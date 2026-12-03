@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T09:21:11+00:00",
+  "generated_at": "2026-12-03T13:45:14+00:00",
   "available": true,
-  "net_lean": 0.3,
+  "net_lean": 0.5,
   "label": "tightening",
   "indicators": [
     {
@@ -33,8 +33,8 @@
       "name": "Reverse-repo cushion",
       "unit": "$B",
       "weight": 0.15,
-      "latest": 0.57,
-      "as_of": "2026-12-01",
+      "latest": 0.876,
+      "as_of": "2026-12-02",
       "signal": 1,
       "detail": "1 $B",
       "note": "near-depleted (QT cushion gone)"
@@ -44,22 +44,22 @@
       "name": "10y Treasury yield (term-premium proxy)",
       "unit": "%",
       "weight": 0.2,
-      "latest": 4.93,
-      "as_of": "2026-11-30",
-      "change_90d": 0.14,
-      "signal": 0,
-      "detail": "\u039490d +0.14 %",
-      "note": "neutral"
+      "latest": 5.06,
+      "as_of": "2026-12-01",
+      "change_90d": 0.27,
+      "signal": 1,
+      "detail": "\u039490d +0.27 %",
+      "note": "long-end rising"
     },
     {
       "id": "SOFR_IORB",
       "name": "Repo stress (SOFR \u2212 IORB)",
       "unit": "bp",
       "weight": 0.15,
-      "latest": 0.13,
-      "as_of": "2026-11-30",
+      "latest": 0.09,
+      "as_of": "2026-12-02",
       "signal": 1,
-      "detail": "+0.13%",
+      "detail": "+0.09%",
       "note": "funding stress"
     }
   ],
