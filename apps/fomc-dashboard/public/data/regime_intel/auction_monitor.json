@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:45:27+00:00",
+  "generated_at": "2026-12-04T19:52:23+00:00",
   "available": true,
   "source": "TreasuryDirect TA_WS securities API",
   "method": "Each 5/7/10/20/30y coupon auction scored vs the trailing 12 months of the same term (excluding itself): bid-to-cover, indirect share and dealer share of competitive awards; two weak readings = stress, one = watch (no LLM).",
@@ -1369,12 +1369,30 @@
       "status": "ok"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "term": "10-Year",
+      "auction_date": "2026-12-08",
+      "announcement_date": "2026-12-03",
+      "offering_amount": "39000000000",
+      "reopening": true
+    },
+    {
+      "term": "30-Year",
+      "auction_date": "2026-12-10",
+      "announcement_date": "2026-12-03",
+      "offering_amount": "22000000000",
+      "reopening": true
+    }
+  ],
   "summary": {
     "last_long_end_stress": null,
     "stress_count_90d": 0,
     "watch_count_90d": 2,
-    "next_long_end_auction": null,
-    "read": "0 stress and 2 watch auctions in the last 90 days; no long-end stress in the window; no long-end auction on the calendar."
+    "next_long_end_auction": {
+      "term": "10-Year",
+      "auction_date": "2026-12-08"
+    },
+    "read": "0 stress and 2 watch auctions in the last 90 days; no long-end stress in the window; next long-end auction 10-Year on 2026-12-08."
   }
 }
