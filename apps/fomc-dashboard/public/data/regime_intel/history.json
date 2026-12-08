@@ -675,10 +675,10 @@
     },
     {
       "date": "2026-12-08",
-      "net_lean": 0.6961,
+      "net_lean": 0.6768,
       "inferred_regime": "Tightening",
       "conviction": "High",
-      "new_this_run": 9
+      "new_this_run": 7
     }
   ]
 }
