@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:36:15+00:00",
+  "generated_at": "2026-12-10T01:42:09+00:00",
   "available": true,
   "source": "FRED API + NY Fed ACM + ICE BofA MOVE (via Yahoo)",
   "method": "Deterministic level/20-day-change checks against the 2022-10 and 2023-10 long-end bottoms; valuation boxes use the 2023 levels, timing boxes need elevated MOVE and a stalled front end (no LLM).",
@@ -32,11 +32,11 @@
       "group": "valuation",
       "threshold": 2.52,
       "rule": "latest >= 2.52 (2023-10-19 bottom level)",
-      "latest": 2.89,
-      "as_of": "2026-12-07",
-      "change_20d": 0.29,
+      "latest": 2.88,
+      "as_of": "2026-12-08",
+      "change_20d": 0.25,
       "checked": true,
-      "detail": "2.89 % (20d +0.29)",
+      "detail": "2.88 % (20d +0.25)",
       "note": "Real yield is the cleanest valuation anchor; the 2023 bottom printed 2.52."
     },
     {
@@ -46,11 +46,11 @@
       "group": "valuation",
       "threshold": 0.45,
       "rule": "latest >= 0.45 (2023-10-19 bottom level)",
-      "latest": 0.672,
-      "as_of": "2026-12-07",
-      "change_20d": -0.0478,
+      "latest": 0.615,
+      "as_of": "2026-12-08",
+      "change_20d": -0.0257,
       "checked": true,
-      "detail": "0.67 pp (20d -0.05)",
+      "detail": "0.61 pp (20d -0.03)",
       "note": "Term premium is the compensation for duration risk; it was 0.45 at the 2023 bottom and negative at the 2022 one."
     },
     {
@@ -60,11 +60,11 @@
       "group": "valuation",
       "threshold": 0.05,
       "rule": "20-day change <= +0.05pp",
-      "latest": 2.13,
-      "as_of": "2026-12-08",
-      "change_20d": -0.1,
+      "latest": 2.11,
+      "as_of": "2026-12-09",
+      "change_20d": -0.11,
       "checked": true,
-      "detail": "2.13 % (20d -0.10)",
+      "detail": "2.11 % (20d -0.11)",
       "note": "A long-end bottom needs the selloff to be about term premium, not a repricing of inflation; breakevens must not be running."
     },
     {
@@ -74,11 +74,11 @@
       "group": "timing",
       "threshold": 130,
       "rule": "latest >= 130 (2023 bottom ~130, 2022 ~160)",
-      "latest": 93.5121,
-      "as_of": "2026-12-08",
-      "change_20d": 0.7421,
+      "latest": 88.7364,
+      "as_of": "2026-12-09",
+      "change_20d": 2.7564,
       "checked": false,
-      "detail": "93.51 index (20d +0.74)",
+      "detail": "88.74 index (20d +2.76)",
       "note": "Both bottoms came with rates vol elevated; a calm MOVE says the flush has not happened yet."
     },
     {
@@ -88,11 +88,11 @@
       "group": "timing",
       "threshold": -0.05,
       "rule": "DGS2 >= 0.05pp below its 20d max while DGS30 within 0.05pp of its 20d max",
-      "latest": -0.09,
-      "as_of": "2026-12-07",
-      "change_20d": 0.33,
+      "latest": -0.05,
+      "as_of": "2026-12-08",
+      "change_20d": 0.32,
       "checked": false,
-      "detail": "2y 4.79 is 0.09pp below its 20d max 4.88; 30y 5.37 is 0.10pp below its 20d max 5.47",
+      "detail": "2y 4.83 is 0.05pp below its 20d max 4.88; 30y 5.38 is 0.09pp below its 20d max 5.47",
       "note": "At both bottoms the 2y had stopped rising while the 30y was still printing highs: the steepening that marks the end of a long-end selloff."
     },
     {
@@ -103,10 +103,10 @@
       "threshold": null,
       "rule": "context only",
       "latest": 5.01,
-      "as_of": "2026-12-07",
-      "change_20d": 0.17,
+      "as_of": "2026-12-08",
+      "change_20d": 0.15,
       "checked": null,
-      "detail": "5.01 % (20d +0.17)",
+      "detail": "5.01 % (20d +0.15)",
       "note": "Level of the benchmark long rate."
     },
     {
@@ -116,11 +116,11 @@
       "group": "context",
       "threshold": null,
       "rule": "context only",
-      "latest": 5.37,
-      "as_of": "2026-12-07",
+      "latest": 5.38,
+      "as_of": "2026-12-08",
       "change_20d": 0.12,
       "checked": null,
-      "detail": "5.37 % (20d +0.12)",
+      "detail": "5.38 % (20d +0.12)",
       "note": "Level of the long bond."
     },
     {
@@ -130,11 +130,11 @@
       "group": "context",
       "threshold": null,
       "rule": "context only",
-      "latest": 0.22,
-      "as_of": "2026-12-07",
-      "change_20d": -0.16,
+      "latest": 0.18,
+      "as_of": "2026-12-08",
+      "change_20d": -0.17,
       "checked": null,
-      "detail": "0.22 pp (20d -0.16)",
+      "detail": "0.18 pp (20d -0.17)",
       "note": "Bear steepening is the long-end selloff signature; its reversal marks a bottom."
     },
     {
@@ -145,10 +145,10 @@
       "threshold": null,
       "rule": "context only",
       "latest": 0.53,
-      "as_of": "2026-12-07",
-      "change_20d": -0.13,
+      "as_of": "2026-12-08",
+      "change_20d": -0.09,
       "checked": null,
-      "detail": "0.53 pp (20d -0.13)",
+      "detail": "0.53 pp (20d -0.09)",
       "note": "Belly-to-long slope isolates term premium from the policy path."
     },
     {
