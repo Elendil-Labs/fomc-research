@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:42:04+00:00",
+  "generated_at": "2026-12-11T04:39:17+00:00",
   "available": true,
   "net_lean": 0.6,
   "label": "tightening",
@@ -10,12 +10,12 @@
       "name": "2y Treasury yield (policy-path momentum)",
       "unit": "%",
       "weight": 0.3,
-      "latest": 4.83,
-      "as_of": "2026-12-08",
-      "prior_as_of": "2026-09-09",
-      "change_90d": 0.4,
+      "latest": 4.78,
+      "as_of": "2026-12-09",
+      "prior_as_of": "2026-09-10",
+      "change_90d": 0.22,
       "signal": 1,
-      "detail": "\u039490d +0.40 %",
+      "detail": "\u039490d +0.22 %",
       "note": "market repricing tighter policy"
     },
     {
@@ -23,10 +23,10 @@
       "name": "Curve slope (10y \u2212 2y)",
       "unit": "%",
       "weight": 0.2,
-      "latest": 0.18,
-      "as_of": "2026-12-08",
+      "latest": 0.14,
+      "as_of": "2026-12-09",
       "signal": 0,
-      "detail": "+0.18%",
+      "detail": "+0.14%",
       "note": "neutral"
     },
     {
@@ -34,10 +34,10 @@
       "name": "Fed-funds path (2y \u2212 funds rate)",
       "unit": "%",
       "weight": 0.3,
-      "latest": 0.94,
-      "as_of": "2026-12-08",
+      "latest": 0.89,
+      "as_of": "2026-12-09",
       "signal": 1,
-      "detail": "+0.94%",
+      "detail": "+0.89%",
       "note": "hikes priced in (2y above funds)"
     },
     {
@@ -45,12 +45,12 @@
       "name": "Net liquidity (WALCL \u2212 TGA \u2212 RRP)",
       "unit": "$M",
       "weight": 0.2,
-      "latest": 5774792.0,
-      "as_of": "2026-12-02",
-      "prior_as_of": "2026-09-02",
-      "change_90d": 10259.0,
+      "latest": 5872943.0,
+      "as_of": "2026-12-09",
+      "prior_as_of": "2026-09-09",
+      "change_90d": 20914.0,
       "signal": 0,
-      "detail": "\u039491d +10 $B",
+      "detail": "\u039491d +21 $B",
       "note": "neutral"
     }
   ],

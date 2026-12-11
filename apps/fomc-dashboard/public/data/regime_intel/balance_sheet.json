@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T01:42:01+00:00",
+  "generated_at": "2026-12-11T04:39:15+00:00",
   "available": true,
-  "net_lean": 0.2,
+  "net_lean": 0.0,
   "label": "neutral",
   "indicators": [
     {
@@ -9,11 +9,11 @@
       "name": "Fed balance sheet",
       "unit": "$M",
       "weight": 0.28,
-      "latest": 6737773.0,
-      "as_of": "2026-12-02",
-      "change_90d": 569.0,
+      "latest": 6743107.0,
+      "as_of": "2026-12-09",
+      "change_90d": 2488.0,
       "signal": 0,
-      "detail": "\u039490d +569.00 $M",
+      "detail": "\u039490d +2,488.00 $M",
       "note": "neutral"
     },
     {
@@ -21,11 +21,11 @@
       "name": "Bank reserves",
       "unit": "$M",
       "weight": 0.22,
-      "latest": 2905422.0,
-      "as_of": "2026-12-02",
-      "change_90d": 10891.0,
+      "latest": 2992295.0,
+      "as_of": "2026-12-09",
+      "change_90d": 985.0,
       "signal": 0,
-      "detail": "\u039490d +10,891.00 $M",
+      "detail": "\u039490d +985.00 $M",
       "note": "neutral"
     },
     {
@@ -33,10 +33,10 @@
       "name": "Reverse-repo cushion",
       "unit": "$B",
       "weight": 0.15,
-      "latest": 0.281,
-      "as_of": "2026-12-09",
+      "latest": 2.645,
+      "as_of": "2026-12-10",
       "signal": 1,
-      "detail": "0 $B",
+      "detail": "3 $B",
       "note": "near-depleted (QT cushion gone)"
     },
     {
@@ -44,12 +44,12 @@
       "name": "10y Treasury yield (term-premium proxy)",
       "unit": "%",
       "weight": 0.2,
-      "latest": 5.01,
-      "as_of": "2026-12-08",
-      "change_90d": 0.18,
-      "signal": 1,
-      "detail": "\u039490d +0.18 %",
-      "note": "long-end rising"
+      "latest": 4.92,
+      "as_of": "2026-12-09",
+      "change_90d": -0.03,
+      "signal": 0,
+      "detail": "\u039490d -0.03 %",
+      "note": "neutral"
     },
     {
       "id": "SOFR_IORB",
@@ -57,7 +57,7 @@
       "unit": "bp",
       "weight": 0.15,
       "latest": -0.24,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "signal": -1,
       "detail": "-0.24%",
       "note": "ample funding"
