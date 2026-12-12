@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:39:23+00:00",
+  "generated_at": "2026-12-12T04:28:01+00:00",
   "available": true,
   "source": "CFTC Traders in Financial Futures (futures only)",
   "method": "Net = long - short per trader class from the weekly TFF futures-only report; 1w/4w changes, selling streaks and 26-week spec lows computed over the merged current-week + yearly history (no LLM).",
@@ -7,24 +7,19 @@
     {
       "id": "UST_10Y",
       "name": "10y T-Note",
-      "as_of": "2026-12-01",
-      "open_interest": 6256437,
-      "am_net": 3246975,
-      "am_net_change_1w": -86117,
-      "am_net_change_4w": 216739,
-      "lf_net": -2468464,
-      "lf_net_change_1w": 98452,
-      "lf_net_change_4w": -206154,
-      "dealer_net": -695473,
-      "am_selling_streak_weeks": 1,
+      "as_of": "2026-12-08",
+      "open_interest": 6314309,
+      "am_net": 3224985,
+      "am_net_change_1w": -21990,
+      "am_net_change_4w": 71224,
+      "lf_net": -2617385,
+      "lf_net_change_1w": -148921,
+      "lf_net_change_4w": -316058,
+      "dealer_net": -611228,
+      "am_selling_streak_weeks": 2,
       "am_stopped_selling": false,
-      "lf_net_26w_low": false,
+      "lf_net_26w_low": true,
       "history": [
-        {
-          "report_date": "2026-09-15",
-          "am_net": 2634980,
-          "lf_net": -1868126
-        },
         {
           "report_date": "2026-09-22",
           "am_net": 2531384,
@@ -79,30 +74,30 @@
           "report_date": "2026-12-01",
           "am_net": 3246975,
           "lf_net": -2468464
+        },
+        {
+          "report_date": "2026-12-08",
+          "am_net": 3224985,
+          "lf_net": -2617385
         }
       ]
     },
     {
       "id": "ULTRA_10Y",
       "name": "Ultra 10y T-Note",
-      "as_of": "2026-12-01",
-      "open_interest": 2533342,
-      "am_net": 782925,
-      "am_net_change_1w": 30420,
-      "am_net_change_4w": 67696,
-      "lf_net": -351939,
-      "lf_net_change_1w": -6913,
-      "lf_net_change_4w": -93838,
-      "dealer_net": -308271,
+      "as_of": "2026-12-08",
+      "open_interest": 2570645,
+      "am_net": 829940,
+      "am_net_change_1w": 47015,
+      "am_net_change_4w": 96108,
+      "lf_net": -388131,
+      "lf_net_change_1w": -36192,
+      "lf_net_change_4w": -84532,
+      "dealer_net": -319520,
       "am_selling_streak_weeks": 0,
-      "am_stopped_selling": false,
+      "am_stopped_selling": true,
       "lf_net_26w_low": false,
       "history": [
-        {
-          "report_date": "2026-09-15",
-          "am_net": 743267,
-          "lf_net": -399246
-        },
         {
           "report_date": "2026-09-22",
           "am_net": 726520,
@@ -157,30 +152,30 @@
           "report_date": "2026-12-01",
           "am_net": 782925,
           "lf_net": -351939
+        },
+        {
+          "report_date": "2026-12-08",
+          "am_net": 829940,
+          "lf_net": -388131
         }
       ]
     },
     {
       "id": "UST_BOND",
       "name": "T-Bond",
-      "as_of": "2026-12-01",
-      "open_interest": 1888190,
-      "am_net": 328140,
-      "am_net_change_1w": 18356,
-      "am_net_change_4w": -87239,
-      "lf_net": -102561,
-      "lf_net_change_1w": -12106,
-      "lf_net_change_4w": 63696,
-      "dealer_net": -235806,
+      "as_of": "2026-12-08",
+      "open_interest": 1882834,
+      "am_net": 345654,
+      "am_net_change_1w": 17514,
+      "am_net_change_4w": -49336,
+      "lf_net": -127194,
+      "lf_net_change_1w": -24633,
+      "lf_net_change_4w": 22664,
+      "dealer_net": -235124,
       "am_selling_streak_weeks": 0,
-      "am_stopped_selling": false,
+      "am_stopped_selling": true,
       "lf_net_26w_low": false,
       "history": [
-        {
-          "report_date": "2026-09-15",
-          "am_net": 460662,
-          "lf_net": -211735
-        },
         {
           "report_date": "2026-09-22",
           "am_net": 413616,
@@ -235,30 +230,30 @@
           "report_date": "2026-12-01",
           "am_net": 328140,
           "lf_net": -102561
+        },
+        {
+          "report_date": "2026-12-08",
+          "am_net": 345654,
+          "lf_net": -127194
         }
       ]
     },
     {
       "id": "ULTRA_BOND",
       "name": "Ultra T-Bond",
-      "as_of": "2026-12-01",
-      "open_interest": 2481921,
-      "am_net": 982901,
-      "am_net_change_1w": 15971,
-      "am_net_change_4w": 107385,
-      "lf_net": -881797,
-      "lf_net_change_1w": -598,
-      "lf_net_change_4w": -85568,
-      "dealer_net": -171890,
+      "as_of": "2026-12-08",
+      "open_interest": 2471167,
+      "am_net": 998802,
+      "am_net_change_1w": 15901,
+      "am_net_change_4w": 87057,
+      "lf_net": -889503,
+      "lf_net_change_1w": -7706,
+      "lf_net_change_4w": -73815,
+      "dealer_net": -175051,
       "am_selling_streak_weeks": 0,
       "am_stopped_selling": true,
       "lf_net_26w_low": false,
       "history": [
-        {
-          "report_date": "2026-09-15",
-          "am_net": 906879,
-          "lf_net": -813426
-        },
         {
           "report_date": "2026-09-22",
           "am_net": 932327,
@@ -313,15 +308,20 @@
           "report_date": "2026-12-01",
           "am_net": 982901,
           "lf_net": -881797
+        },
+        {
+          "report_date": "2026-12-08",
+          "am_net": 998802,
+          "lf_net": -889503
         }
       ]
     }
   ],
   "summary": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-08",
     "real_money_distribution": false,
     "spec_capitulation": false,
-    "am_stopped_selling_count": 1,
-    "read": "Asset managers cut net length over 4 weeks in 1 of 4 contracts (no broad distribution); leveraged funds at a 26-week net low in 0 (no capitulation); real money has stopped selling in 1."
+    "am_stopped_selling_count": 3,
+    "read": "Asset managers cut net length over 4 weeks in 1 of 4 contracts (no broad distribution); leveraged funds at a 26-week net low in 1 (no capitulation); real money has stopped selling in 3."
   }
 }

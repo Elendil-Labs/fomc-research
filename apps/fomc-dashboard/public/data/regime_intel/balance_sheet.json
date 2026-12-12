@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T04:39:15+00:00",
+  "generated_at": "2026-12-12T04:27:53+00:00",
   "available": true,
-  "net_lean": 0.0,
+  "net_lean": 0.15,
   "label": "neutral",
   "indicators": [
     {
@@ -33,10 +33,10 @@
       "name": "Reverse-repo cushion",
       "unit": "$B",
       "weight": 0.15,
-      "latest": 2.645,
-      "as_of": "2026-12-10",
+      "latest": 0.376,
+      "as_of": "2026-12-11",
       "signal": 1,
-      "detail": "3 $B",
+      "detail": "0 $B",
       "note": "near-depleted (QT cushion gone)"
     },
     {
@@ -44,8 +44,8 @@
       "name": "10y Treasury yield (term-premium proxy)",
       "unit": "%",
       "weight": 0.2,
-      "latest": 4.92,
-      "as_of": "2026-12-09",
+      "latest": 4.93,
+      "as_of": "2026-12-10",
       "change_90d": -0.03,
       "signal": 0,
       "detail": "\u039490d -0.03 %",
@@ -56,11 +56,11 @@
       "name": "Repo stress (SOFR \u2212 IORB)",
       "unit": "bp",
       "weight": 0.15,
-      "latest": -0.24,
-      "as_of": "2026-12-09",
-      "signal": -1,
-      "detail": "-0.24%",
-      "note": "ample funding"
+      "latest": 0.0,
+      "as_of": "2026-12-10",
+      "signal": 0,
+      "detail": "+0.00%",
+      "note": "neutral"
     }
   ],
   "method": "Weighted -1/0/+1 signals from FRED primary series (deterministic; no LLM).",
