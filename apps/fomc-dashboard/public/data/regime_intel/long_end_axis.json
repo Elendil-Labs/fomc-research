@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:11:19+00:00",
+  "generated_at": "2026-12-16T11:37:17+00:00",
   "available": true,
   "source": "FRED API + NY Fed ACM + ICE BofA MOVE (via Yahoo)",
   "method": "Deterministic level/20-day-change checks against the 2022-10 and 2023-10 long-end bottoms; valuation boxes use the 2023 levels, timing boxes need elevated MOVE and a stalled front end (no LLM).",

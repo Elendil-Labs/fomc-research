@@ -710,10 +710,10 @@
     },
     {
       "date": "2026-12-16",
-      "net_lean": 0.6239,
+      "net_lean": 0.6333,
       "inferred_regime": "Tightening",
       "conviction": "High",
-      "new_this_run": 1
+      "new_this_run": 3
     }
   ]
 }
