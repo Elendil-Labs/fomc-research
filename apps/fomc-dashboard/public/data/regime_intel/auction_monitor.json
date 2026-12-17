@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:37:19+00:00",
+  "generated_at": "2026-12-17T11:36:53+00:00",
   "available": true,
   "source": "TreasuryDirect TA_WS securities API",
   "method": "Each 5/7/10/20/30y coupon auction scored vs the trailing 12 months of the same term (excluding itself): bid-to-cover, indirect share and dealer share of competitive awards; two weak readings = stress, one = watch (no LLM).",
@@ -1407,8 +1407,8 @@
   "summary": {
     "last_long_end_stress": null,
     "stress_count_90d": 0,
-    "watch_count_90d": 2,
+    "watch_count_90d": 1,
     "next_long_end_auction": null,
-    "read": "0 stress and 2 watch auctions in the last 90 days; no long-end stress in the window; no long-end auction on the calendar."
+    "read": "0 stress and 1 watch auctions in the last 90 days; no long-end stress in the window; no long-end auction on the calendar."
   }
 }

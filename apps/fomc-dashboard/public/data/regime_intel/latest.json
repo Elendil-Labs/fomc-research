@@ -1,79 +1,79 @@
 {
-  "generated_at": "2026-12-16T11:37:07+00:00",
-  "run_id": "2026-12-16T11:36:18+00:00",
+  "generated_at": "2026-12-17T11:36:41+00:00",
+  "run_id": "2026-12-17T11:35:45+00:00",
   "window_start": "2026-10-28",
-  "window_end": "2026-12-16",
+  "window_end": "2026-12-17",
   "current_repo_regime": "Tightening",
   "inferred_regime": "Tightening",
   "conviction": "High",
   "evidence_shares": {
-    "easing": 0.0687,
-    "neutral": 0.2292,
-    "tightening": 0.702
+    "easing": 0.0732,
+    "neutral": 0.2451,
+    "tightening": 0.6818
   },
-  "net_lean": 0.6333,
+  "net_lean": 0.6086,
   "evidence_dir": "tightening",
   "next_fomc_meeting": "2027-01-27",
-  "new_this_run": 3,
-  "n_sources": 315,
-  "n_events": 205,
+  "new_this_run": 5,
+  "n_sources": 321,
+  "n_events": 212,
   "stale": false,
   "error_summary": null,
   "bucket_scores": {
     "employment": {
       "shares": {
-        "easing": 0.2055,
-        "neutral": 0.6179,
-        "tightening": 0.1766
+        "easing": 0.2287,
+        "neutral": 0.6112,
+        "tightening": 0.1602
       },
-      "net": -0.0289,
+      "net": -0.0685,
       "dominant": "easing",
       "label": "leaning easing",
-      "n": 34,
-      "n_sources": 50,
-      "weight_sum": 16.114
+      "n": 35,
+      "n_sources": 52,
+      "weight_sum": 17.764
     },
     "inflation": {
       "shares": {
-        "easing": 0.1757,
-        "neutral": 0.0832,
-        "tightening": 0.741
+        "easing": 0.1325,
+        "neutral": 0.0917,
+        "tightening": 0.7758
       },
-      "net": 0.5653,
+      "net": 0.6433,
       "dominant": "tightening",
       "label": "strongly tightening",
-      "n": 23,
-      "n_sources": 45,
-      "weight_sum": 16.217
+      "n": 22,
+      "n_sources": 43,
+      "weight_sum": 14.717
     },
     "fed_communications": {
       "shares": {
-        "easing": 0.0273,
-        "neutral": 0.2266,
-        "tightening": 0.746
+        "easing": 0.0266,
+        "neutral": 0.2341,
+        "tightening": 0.7393
       },
-      "net": 0.7187,
+      "net": 0.7127,
       "dominant": "tightening",
       "label": "strongly tightening",
-      "n": 52,
-      "n_sources": 70,
-      "weight_sum": 36.579
+      "n": 54,
+      "n_sources": 71,
+      "weight_sum": 37.629
     },
     "market_pricing": {
       "shares": {
-        "easing": 0.0231,
-        "neutral": 0.102,
-        "tightening": 0.8749
+        "easing": 0.0221,
+        "neutral": 0.1255,
+        "tightening": 0.8524
       },
-      "net": 0.8518,
+      "net": 0.8303,
       "dominant": "tightening",
       "label": "strongly tightening",
-      "n": 105,
-      "n_sources": 145,
-      "weight_sum": 40.732
+      "n": 110,
+      "n_sources": 150,
+      "weight_sum": 42.663
     }
   },
-  "summary": "Regime read: Tightening. Of the weighted evidence, 70% points tightening, 23% mixed, and 7% easing. Inflation is strongly tightening (per U.S. Bureau of Labor Statistics: Consumer Price Index Summary). Fed communications are strongly tightening (per Federal Reserve: Transcript of Chairman Warsh\u2019s Press Conference December 9, 2026). Employment is leaning easing and market pricing is strongly tightening.",
+  "summary": "Regime read: Tightening. Of the weighted evidence, 68% points tightening, 25% mixed, and 7% easing. Inflation is strongly tightening (per U.S. Bureau of Labor Statistics: Consumer Price Index News Release - November 2026 Results). Fed communications are strongly tightening (per Federal Reserve: Speech by Vice Chair for Supervision Bowman on cross currents in the U.S. economy and outlook for monetary policy). Employment is leaning easing and market pricing is strongly tightening.",
   "what_would_change_the_call": [
     "A second consecutive upside inflation surprise.",
     "Front-end (2Y) yields rising materially further over the intermeeting window.",
@@ -119,9 +119,9 @@
   ],
   "spytlt": {
     "window_days": 10,
-    "spy_ret": -0.0484,
-    "tlt_ret": 0.0102,
-    "as_of": "2026-12-14",
+    "spy_ret": -0.0578,
+    "tlt_ret": 0.0231,
+    "as_of": "2026-12-16",
     "status": "not_confirmed"
   },
   "scoring": {
@@ -152,7 +152,7 @@
   },
   "sources": [
     {
-      "id": "src_259",
+      "id": "src_267",
       "title": "Why a CPI surprise could trip up the Fed's rate-cutting plans",
       "publisher": "MarketWatch",
       "url": "https://www.marketwatch.com/story/why-a-cpi-surprise-could-trip-up-the-feds-rate-cutting-plans-32a7a494",
@@ -172,7 +172,7 @@
       "is_new": false
     },
     {
-      "id": "src_159",
+      "id": "src_167",
       "title": "Inflation edges up, highlighting Fed's bumpy path to stable prices",
       "publisher": "CFODive",
       "url": "https://www.cfodive.com/news/inflation-edges-up-highlighting-fed-bumpy-path-stable-prices-federal-reserve-CPI/732857/",
@@ -192,7 +192,7 @@
       "is_new": false
     },
     {
-      "id": "src_257",
+      "id": "src_265",
       "title": "Lower-Than-Expected Inflation Keeps Fed On Track For October Rate Cut",
       "publisher": "Investopedia",
       "url": "https://www.investopedia.com/lower-than-expected-inflation-keeps-fed-on-track-for-october-rate-cut-11836354",
@@ -212,7 +212,7 @@
       "is_new": false
     },
     {
-      "id": "src_256",
+      "id": "src_264",
       "title": "Tame US inflation gives the Fed room for more rate cuts",
       "publisher": "ING",
       "url": "https://think.ing.com/articles/tame-us-inflation-gives-the-fed-room-for-more-cuts/",
@@ -232,7 +232,7 @@
       "is_new": false
     },
     {
-      "id": "src_183",
+      "id": "src_192",
       "title": "CPI Surprises to the Downside",
       "publisher": "ADM Investor Services",
       "url": "https://www.admis.com/cpi-surprises-to-the-downside/",
@@ -252,7 +252,7 @@
       "is_new": false
     },
     {
-      "id": "src_073",
+      "id": "src_081",
       "title": "Daily Treasury Rates \u2014 November 2026",
       "publisher": "U.S. Department of the Treasury",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
@@ -272,7 +272,7 @@
       "is_new": false
     },
     {
-      "id": "src_258",
+      "id": "src_266",
       "title": "Economic News Releases",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/bls/newsrels.htm",
@@ -292,7 +292,7 @@
       "is_new": false
     },
     {
-      "id": "src_270",
+      "id": "src_278",
       "title": "US weekly jobless claims hover near 57-year lows",
       "publisher": "Reuters",
       "url": "https://kelo.com/2026/10/29/us-weekly-jobless-claims-hover-near-57-year-lows/",
@@ -312,7 +312,7 @@
       "is_new": false
     },
     {
-      "id": "src_271",
+      "id": "src_279",
       "title": "US unemployment claims slide to 194,000, the lowest since mid-July",
       "publisher": "Associated Press",
       "url": "https://www.citizensvoice.com/2026/10/29/us-unemployment-claims-oct-29/",
@@ -332,7 +332,7 @@
       "is_new": false
     },
     {
-      "id": "src_272",
+      "id": "src_280",
       "title": "FOMC October 29, 2026 Preview: Gold, Rate Odds & Key Data",
       "publisher": "XAU Daily",
       "url": "https://xaudaily.com/en/topic/fomc-october-2026.html",
@@ -352,7 +352,7 @@
       "is_new": false
     },
     {
-      "id": "src_273",
+      "id": "src_281",
       "title": "Fed Holds US Rate as S&P 500 Gains 0.3%",
       "publisher": "Rio Times",
       "url": "https://www.riotimesonline.com/global-economy-briefing-october-29-2026",
@@ -372,7 +372,7 @@
       "is_new": false
     },
     {
-      "id": "src_292",
+      "id": "src_300",
       "title": "FOMC Statement",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcstatements.htm",
@@ -392,7 +392,7 @@
       "is_new": false
     },
     {
-      "id": "src_293",
+      "id": "src_301",
       "title": "Quarterly Data Series on Business Employment Dynamics",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/cewbd.htm",
@@ -412,7 +412,7 @@
       "is_new": false
     },
     {
-      "id": "src_294",
+      "id": "src_302",
       "title": "Metropolitan Area Employment and Unemployment",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/metro.nr0.htm",
@@ -432,7 +432,7 @@
       "is_new": false
     },
     {
-      "id": "src_265",
+      "id": "src_273",
       "title": "Personal Consumption Expenditures Price Index",
       "publisher": "U.S. Bureau of Economic Analysis",
       "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
@@ -452,7 +452,7 @@
       "is_new": false
     },
     {
-      "id": "src_129",
+      "id": "src_138",
       "title": "CPI Home",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/CPI/",
@@ -472,7 +472,7 @@
       "is_new": false
     },
     {
-      "id": "src_130",
+      "id": "src_139",
       "title": "Monetary Policy",
       "publisher": "Board of Governors of the Federal Reserve System",
       "url": "https://www.federalreserve.gov/monetarypolicy.htm?",
@@ -492,7 +492,7 @@
       "is_new": false
     },
     {
-      "id": "src_267",
+      "id": "src_275",
       "title": "Personal Income and Outlays, September 2026",
       "publisher": "U.S. Bureau of Economic Analysis",
       "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-September-2026",
@@ -512,7 +512,7 @@
       "is_new": false
     },
     {
-      "id": "src_268",
+      "id": "src_276",
       "title": "GDP, 3rd Quarter 2026 \u2014 Advance Estimate",
       "publisher": "U.S. Bureau of Economic Analysis",
       "url": "https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026",
@@ -532,27 +532,26 @@
       "is_new": false
     },
     {
-      "id": "src_315",
-      "title": "U.S. Economy at a Glance",
+      "id": "src_005",
+      "title": "United States Economy at a Glance",
       "publisher": "U.S. Bureau of Labor Statistics",
-      "url": "https://www.bls.gov/eag/eag.us.htm",
-      "published_at": "2026-10-28T00:00:00-04:00",
+      "url": "https://www.bls.gov/eag/eag.us.htm?kbid=93121",
+      "published_at": "2026-12-16T00:00:00-05:00",
       "bucket": "employment",
       "direction": "easing",
       "score": -1,
-      "importance": "high",
-      "confidence": "high",
+      "importance": "medium",
+      "confidence": "medium",
       "claim_type": "official_data",
-      "event_key": "2026_09_employment_data",
-      "evidence_text": "September payroll growth was revised to a preliminary 29,000 increase, while the unemployment rate rose to 4.2% from 4.1% in August.",
-      "why_it_matters": "A cooling labor market reduces demand-driven inflation pressure and supports additional policy easing.",
+      "event_key": "2026_11_employment_situation_release",
+      "evidence_text": "The unemployment rate declined from 4.2 percent in September to 4.0 percent in November, while payroll employment was reported as essentially unchanged in November.",
+      "why_it_matters": "The combination of stable-to-lower unemployment and weak payroll momentum suggests cooling labor demand, though the unemployment rate alone does not signal acute slack.",
       "official": true,
-      "collected_at": "2026-10-30T17:06:46+00:00",
       "first_seen_at": "2026-10-29T17:30:13+00:00",
       "is_new": false
     },
     {
-      "id": "src_298",
+      "id": "src_305",
       "title": "Federal Reserve keeps rates unchanged despite elevated inflation",
       "publisher": "The Associated Press",
       "url": "https://www.thereporteronline.com/2026/10/28/fed-meeting-interest-rates/",
@@ -572,7 +571,7 @@
       "is_new": false
     },
     {
-      "id": "src_299",
+      "id": "src_306",
       "title": "Fed meeting live updates: Interest rates held steady in split vote",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/economy/policy/live/fed-meeting-live-updates-interest-rates-held-steady-in-split-vote-warsh-says-politics-played-no-role-ahead-of-midterm-elections-191946928.html",
@@ -592,7 +591,7 @@
       "is_new": false
     },
     {
-      "id": "src_289",
+      "id": "src_297",
       "title": "Fed meeting recap: Warsh says central bank will host fewer rate-setting ...",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/10/28/fed-meeting-today-live-updates.html",
@@ -612,7 +611,7 @@
       "is_new": false
     },
     {
-      "id": "src_300",
+      "id": "src_307",
       "title": "Fed holds rates steady as it awaits more information",
       "publisher": "Reuters",
       "url": "https://www.newsobserver.com/news/nation-world/national/article317819208.html",
@@ -632,7 +631,7 @@
       "is_new": false
     },
     {
-      "id": "src_301",
+      "id": "src_308",
       "title": "Federal Reserve holds interest rates steady as midterm elections loom",
       "publisher": "ABC News",
       "url": "https://abcnews.com/Business/federal-reserve-set-issue-interest-rate-decision-midterm/story?id=137599228",
@@ -652,26 +651,26 @@
       "is_new": false
     },
     {
-      "id": "src_295",
+      "id": "src_031",
       "title": "Federal Reserve issues FOMC statement",
-      "publisher": "Federal Reserve Board",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-      "published_at": "2026-10-28T14:00:00Z",
+      "publisher": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_at": "2026-12-09T14:00:00Z",
       "bucket": "fed_communications",
       "direction": "tightening",
-      "score": 1,
+      "score": 2,
       "importance": "high",
       "confidence": "high",
       "claim_type": "documented_fact",
-      "event_key": "2026_10_28_fomc_statement",
-      "evidence_text": "The FOMC maintained the federal funds target range at 3.75% to 4% and stated that inflation remained elevated.",
-      "why_it_matters": "Holding rates while emphasizing elevated inflation signals that further easing is not yet assured.",
+      "event_key": "2026_12_09_fomc_rate_hike",
+      "evidence_text": "The FOMC unanimously raised the federal funds target range by 25 basis points to 4.00%\u20134.25% while stating that inflation remains elevated.",
+      "why_it_matters": "An enacted rate increase is direct evidence that the reaction function has shifted toward restraining inflation rather than providing additional easing.",
       "official": true,
       "first_seen_at": "2026-10-29T17:30:13+00:00",
       "is_new": false
     },
     {
-      "id": "src_286",
+      "id": "src_294",
       "title": "FOMC Press Conference, October 28, 2026",
       "publisher": "Board of Governors of the Federal Reserve System",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261028.htm",
@@ -691,7 +690,7 @@
       "is_new": false
     },
     {
-      "id": "src_274",
+      "id": "src_282",
       "title": "US Fed Meeting Highlights: Federal Reserve keeps rates unchanged",
       "publisher": "CNBC-TV18",
       "url": "https://www.cnbctv18.com/market/us-fed-meeting-live-updates-fed-rate-decision-today-october-2026-fomc-kevin-warsh-speech-key-announcements-outcome-market-impacts-liveblog-20021557.htm",
@@ -711,7 +710,7 @@
       "is_new": false
     },
     {
-      "id": "src_287",
+      "id": "src_295",
       "title": "FOMC Press Conference, October 28, 2026",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/newsevents.htm",
@@ -731,7 +730,7 @@
       "is_new": false
     },
     {
-      "id": "src_302",
+      "id": "src_309",
       "title": "Federal Reserve holds interest rates steady despite inflation concerns",
       "publisher": "USA Today",
       "url": "https://www.usatoday.com/story/money/economy/2026/10/28/federal-reserve-october-interest-rate-decision--live/92441632007/",
@@ -751,27 +750,26 @@
       "is_new": false
     },
     {
-      "id": "src_020",
-      "title": "Federal Reserve Meeting calendars and information",
+      "id": "src_046",
+      "title": "Meeting calendars and information",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "published_at": "2026-12-10T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00-05:00",
       "bucket": "fed_communications",
       "direction": "neutral",
       "score": 0,
-      "importance": "low",
+      "importance": "medium",
       "confidence": "high",
       "claim_type": "documented_fact",
-      "event_key": "2026_12_fomc_rate_decision",
-      "evidence_text": "The Federal Reserve calendar records the December 8\u20139, 2026 FOMC meeting and links its statement, implementation note, and projections.",
-      "why_it_matters": "The calendar confirms the policy-event timing but provides no independent reaction-function signal beyond the associated decision materials.",
+      "event_key": "2026_12_fomc_meeting_schedule",
+      "evidence_text": "The December 8\u20139 FOMC meeting produced the latest policy decision, with the next regularly scheduled meeting listed for January 27\u201328, 2027.",
+      "why_it_matters": "The timing identifies the next decision window but provides no independent signal about the direction of the reaction function.",
       "official": true,
-      "collected_at": "2026-12-11T04:38:20+00:00",
       "first_seen_at": "2026-10-29T17:30:13+00:00",
       "is_new": false
     },
     {
-      "id": "src_269",
+      "id": "src_277",
       "title": "TREASURIES-Short-term Treasury yields fall as Fed prompts rethink of rate-hike wagers",
       "publisher": "Reuters via Fidelity",
       "url": "https://www.fidelity.com/news/article/us-markets/202610290043RTRSNEWSCOMBINED_L3N46F0DL_1",
@@ -791,7 +789,7 @@
       "is_new": false
     },
     {
-      "id": "src_275",
+      "id": "src_283",
       "title": "10-year Treasury yield hovers below 5% after strong GDP ...",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/10/29/treasury-yields-federal-reserve-rates.html",
@@ -811,27 +809,26 @@
       "is_new": false
     },
     {
-      "id": "src_011",
+      "id": "src_002",
       "title": "Market Yield on U.S. Treasury Securities at 2-Year Constant Maturity",
-      "publisher": "Federal Reserve Bank of St. Louis FRED",
-      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-01-01&coed=2026-12-10",
-      "published_at": "2026-12-11T08:00:00-05:00",
+      "publisher": "FRED",
+      "url": "https://fred.stlouisfed.org/series/DGS2/data",
+      "published_at": "2026-12-16T15:16:00-06:00",
       "bucket": "market_pricing",
       "direction": "tightening",
       "score": 1,
       "importance": "medium",
       "confidence": "high",
       "claim_type": "official_data",
-      "event_key": "2026_12_10_two_year_treasury_yield",
-      "evidence_text": "The two-year Treasury yield was 4.78% on December 10, following the Federal Reserve's rate increase to a 4.00%\u20134.25% target range.",
-      "why_it_matters": "The elevated short-maturity yield is consistent with expectations for a prolonged restrictive stance rather than near-term easing.",
+      "event_key": "2026_12_2y_treasury_yield",
+      "evidence_text": "FRED recorded a 4.67% two-year Treasury yield on December 15, compared with 4.78% on December 9.",
+      "why_it_matters": "The yield remains high relative to the policy-rate midpoint, signaling restrictive expected policy despite a modest post-meeting decline.",
       "official": true,
-      "collected_at": "2026-12-16T05:10:18+00:00",
       "first_seen_at": "2026-10-29T17:30:13+00:00",
       "is_new": false
     },
     {
-      "id": "src_276",
+      "id": "src_284",
       "title": "Daily Treasury Outlook - Singapore",
       "publisher": "OCBC",
       "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/gbc/pdf/daily%20treasury%20outlook/2026/dto%20291026%20.pdf",
@@ -851,7 +848,7 @@
       "is_new": false
     },
     {
-      "id": "src_277",
+      "id": "src_285",
       "title": "US Federal Reserve Keeps Rates Unchanged Despite Elevated Inflation",
       "publisher": "ETV Bharat",
       "url": "https://www.etvbharat.com/amp/en/business/us-federal-reserve-keeps-rates-unchanged-despite-elevated-inflation-enn26102900469",
@@ -871,7 +868,7 @@
       "is_new": false
     },
     {
-      "id": "src_290",
+      "id": "src_298",
       "title": "Fed holds rates steady despite concerns over inflation",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html",
@@ -891,7 +888,7 @@
       "is_new": false
     },
     {
-      "id": "src_278",
+      "id": "src_286",
       "title": "Perspective: Morning Commentary for October 29",
       "publisher": "StoneX",
       "url": "https://www.stonex.com/en/insights/perspective-morning-commentary-for-october-29-2026-10-29/",
@@ -911,7 +908,7 @@
       "is_new": false
     },
     {
-      "id": "src_279",
+      "id": "src_287",
       "title": "Fed Policy Monitor: Supporting a timelier return to target",
       "publisher": "National Bank of Canada",
       "url": "https://www.nbc.ca/content/dam/bnc/taux-analyses/analyse-eco/fed-policy-monitor.pdf",
@@ -931,7 +928,7 @@
       "is_new": false
     },
     {
-      "id": "src_285",
+      "id": "src_293",
       "title": "Fed holds rates steady as it awaits accumulation of more information",
       "publisher": "Reuters",
       "url": "https://virginiabusiness.com/fed-holds-rates-steady-ahead-of-us-midterm-elections/",
@@ -951,7 +948,7 @@
       "is_new": false
     },
     {
-      "id": "src_303",
+      "id": "src_310",
       "title": "Treasury yields tick higher after Fed interest rate decision",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/10/28/us-treasurys-bonds-yields-federal-reserve.html",
@@ -971,7 +968,7 @@
       "is_new": false
     },
     {
-      "id": "src_280",
+      "id": "src_288",
       "title": "Fed keeps interest rates unchanged, but two officials dissent",
       "publisher": "CNN",
       "url": "https://edition.cnn.com/2026/10/28/business/live-news/federal-reserve-interest-rate-october",
@@ -991,7 +988,7 @@
       "is_new": false
     },
     {
-      "id": "src_281",
+      "id": "src_289",
       "title": "Analysis\u2014Fed highlights economic strength but muddies outlook",
       "publisher": "Reuters",
       "url": "https://www.charlotteobserver.com/news/nation-world/national/article317827289.html",
@@ -1011,7 +1008,7 @@
       "is_new": false
     },
     {
-      "id": "src_284",
+      "id": "src_292",
       "title": "BLS Weekly Update",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/opub/update.htm",
@@ -1031,7 +1028,7 @@
       "is_new": false
     },
     {
-      "id": "src_012",
+      "id": "src_016",
       "title": "Unemployment Insurance Weekly Claims Report",
       "publisher": "U.S. Department of Labor",
       "url": "https://www.dol.gov/ui/data.pdf",
@@ -1046,11 +1043,12 @@
       "evidence_text": "Initial claims rose to 193,000 for the week ending December 5, while the four-week moving average declined to 191,750.",
       "why_it_matters": "The modest weekly increase signals limited near-term deterioration, but the lower moving average does not indicate a decisive labor-market weakening that would compel faster easing.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-10-30T17:06:46+00:00",
       "is_new": false
     },
     {
-      "id": "src_266",
+      "id": "src_274",
       "title": "Personal Consumption Expenditures Price Index, Excluding Food and Energy",
       "publisher": "U.S. Bureau of Economic Analysis",
       "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy",
@@ -1070,7 +1068,7 @@
       "is_new": false
     },
     {
-      "id": "src_260",
+      "id": "src_268",
       "title": "Employment Cost Index Summary - Third Quarter 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/eci.nr0.htm",
@@ -1090,7 +1088,7 @@
       "is_new": false
     },
     {
-      "id": "src_263",
+      "id": "src_271",
       "title": "October Fed Meeting: Updates and Commentary",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/economy/policy/articles/october-fed-meeting-live-updates-204129908.html",
@@ -1110,7 +1108,7 @@
       "is_new": false
     },
     {
-      "id": "src_282",
+      "id": "src_290",
       "title": "US inflation",
       "publisher": "Financial Times",
       "url": "https://www.ft.com/us-inflation",
@@ -1130,7 +1128,7 @@
       "is_new": false
     },
     {
-      "id": "src_264",
+      "id": "src_272",
       "title": "Employment Cost Index release schedule, third quarter 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/schedule/news_release/eci.htm",
@@ -1150,7 +1148,7 @@
       "is_new": false
     },
     {
-      "id": "src_304",
+      "id": "src_311",
       "title": "Fed holds rates steady after hiking last meeting, with investors expecting more increases to come",
       "publisher": "U.S. Bank",
       "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/wealth-management/situation-analysis-10-28-2026.pdf",
@@ -1170,7 +1168,7 @@
       "is_new": false
     },
     {
-      "id": "src_305",
+      "id": "src_312",
       "title": "U.S. Treasury Yields Rise Ahead of Federal Reserve Interest-Rate Decision",
       "publisher": "Morningstar",
       "url": "https://www.morningstar.com/news/dow-jones/202610282028/us-treasury-yields-rise-ahead-of-federal-reserve-interest-rate-decision",
@@ -1190,7 +1188,7 @@
       "is_new": false
     },
     {
-      "id": "src_306",
+      "id": "src_313",
       "title": "US Short-Term Yields Fall as Traders Parse Warsh, Fed Path",
       "publisher": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-10-28/bond-traders-see-90-chance-of-december-hike-after-fed-holds",
@@ -1210,7 +1208,7 @@
       "is_new": false
     },
     {
-      "id": "src_307",
+      "id": "src_314",
       "title": "Kevin Warsh Vows No Ifs, Ands or Buts on Delivering Price Stability as Fed Holds Rates in October",
       "publisher": "J.P. Morgan",
       "url": "https://www.jpmorgan.com/insights/markets-and-economy/economy/kevin-warsh-october-2026-federal-reserve-holds-rates-vows-to-deliver-price-stability",
@@ -1230,27 +1228,26 @@
       "is_new": false
     },
     {
-      "id": "src_008",
-      "title": "H.15 Selected Interest Rates (Daily)",
-      "publisher": "Federal Reserve Board",
+      "id": "src_001",
+      "title": "H.15 Selected Interest Rates Daily December 16, 2026",
+      "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/releases/h15/",
-      "published_at": "2026-12-14T16:15:00-05:00",
+      "published_at": "2026-12-16T16:15:00-05:00",
       "bucket": "market_pricing",
       "direction": "tightening",
       "score": 1,
       "importance": "high",
       "confidence": "high",
       "claim_type": "official_data",
-      "event_key": "2026_12_11_two_year_treasury_yield",
-      "evidence_text": "The two-year Treasury yield was 4.74% on December 11, above the 4.00%\u20134.25% federal funds target range established after the December 9 hike.",
-      "why_it_matters": "A two-year yield above the current policy range signals that markets expect policy to remain restrictive or tighten further over the horizon.",
+      "event_key": "2026_12_2y_treasury_yield",
+      "evidence_text": "The two-year Treasury yield was 4.67% on December 15, down from 4.83% on December 8 but still above the post-hike policy target midpoint.",
+      "why_it_matters": "The elevated two-year yield reflects substantial expected near-term policy restraint, although its decline suggests some easing of tightening expectations after the decision.",
       "official": true,
-      "collected_at": "2026-12-16T05:10:18+00:00",
       "first_seen_at": "2026-10-30T17:06:46+00:00",
       "is_new": false
     },
     {
-      "id": "src_308",
+      "id": "src_315",
       "title": "FOMC holds rates steady, markets mostly follow suit",
       "publisher": "Reuters",
       "url": "https://www.charlotteobserver.com/news/nation-world/national/article317819565.html",
@@ -1270,7 +1267,7 @@
       "is_new": false
     },
     {
-      "id": "src_288",
+      "id": "src_296",
       "title": "Transcript of Chairman Warsh\u2019s Press Conference October 28, 2026",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261028.pdf",
@@ -1290,7 +1287,7 @@
       "is_new": false
     },
     {
-      "id": "src_296",
+      "id": "src_303",
       "title": "Metropolitan Area Employment and Unemployment (Monthly) News Release",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/archives/metro_10282026.htm",
@@ -1310,7 +1307,7 @@
       "is_new": false
     },
     {
-      "id": "src_013",
+      "id": "src_017",
       "title": "Unemployment Insurance Weekly Claims Report",
       "publisher": "U.S. Department of Labor",
       "url": "https://www.dol.gov/index.php/newsroom/releases/eta",
@@ -1330,7 +1327,7 @@
       "is_new": false
     },
     {
-      "id": "src_261",
+      "id": "src_269",
       "title": "Employment Cost Index - September 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/eci.htm",
@@ -1350,7 +1347,7 @@
       "is_new": false
     },
     {
-      "id": "src_309",
+      "id": "src_316",
       "title": "Implementation Note issued October 28, 2026",
       "publisher": "Board of Governors of the Federal Reserve System",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a1.htm",
@@ -1370,7 +1367,7 @@
       "is_new": false
     },
     {
-      "id": "src_310",
+      "id": "src_317",
       "title": "FedWatch",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/en/markets/interest-rates/cme-fedwatch-tool.html",
@@ -1390,7 +1387,7 @@
       "is_new": false
     },
     {
-      "id": "src_245",
+      "id": "src_253",
       "title": "From the US Market Desk: AI Wobbles. Treasuries Step Up.",
       "publisher": "Franklin Templeton Global",
       "url": "https://www.franklintempletonglobal.com/articles/series/from-the-market-desk",
@@ -1410,7 +1407,7 @@
       "is_new": false
     },
     {
-      "id": "src_246",
+      "id": "src_254",
       "title": "Economy Grows Faster as the Federal Reserve Holds Rates Steady",
       "publisher": "Cary Street Partners",
       "url": "https://carystreetpartners.com/insight/weekly-market-brief-11-2-26/",
@@ -1430,7 +1427,7 @@
       "is_new": false
     },
     {
-      "id": "src_247",
+      "id": "src_255",
       "title": "USD/CAD technical outlook, central bank policies and NFP in focus",
       "publisher": "OANDA",
       "url": "https://www.oanda.com/us-en/skills-and-insights/education/market-commentary/chart-of-the-week/usd-cad-technical-outlook/",
@@ -1450,7 +1447,7 @@
       "is_new": false
     },
     {
-      "id": "src_248",
+      "id": "src_256",
       "title": "An Updated Outlook for Interest Rates in 2026 and 2027",
       "publisher": "Southern Ag Today",
       "url": "https://southernagtoday.org/2026/11/02/an-updated-outlook-for-interest-rates-in-2026-and-2027/",
@@ -1470,7 +1467,7 @@
       "is_new": false
     },
     {
-      "id": "src_311",
+      "id": "src_318",
       "title": "FOMC Statement: October 2026",
       "publisher": "J.P. Morgan Asset Management",
       "url": "https://am.jpmorgan.com/pt/en/asset-management/institutional/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-october-2026/",
@@ -1490,7 +1487,7 @@
       "is_new": false
     },
     {
-      "id": "src_243",
+      "id": "src_251",
       "title": "US job openings increase sharply in September",
       "publisher": "Reuters",
       "url": "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KCN3WE20L?channel=frL012",
@@ -1510,7 +1507,7 @@
       "is_new": false
     },
     {
-      "id": "src_249",
+      "id": "src_257",
       "title": "Economic Update: Week of November 2, 2026",
       "publisher": "Interactive Brokers",
       "url": "https://www.interactivebrokers.com/campus/traders-insight/securities/macro/economic-update-week-of-november-2-2026/",
@@ -1530,7 +1527,7 @@
       "is_new": false
     },
     {
-      "id": "src_235",
+      "id": "src_243",
       "title": "Federal Reserve Regulatory Service",
       "publisher": "Board of Governors of the Federal Reserve System",
       "url": "https://www.federalreserve.gov/frrs/federal-reserve-regulatory-service.htm",
@@ -1550,7 +1547,7 @@
       "is_new": false
     },
     {
-      "id": "src_217",
+      "id": "src_225",
       "title": "The Fed Is Suddenly on Hold. When Could It Start Hiking?",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/economy/policy/articles/fed-suddenly-hold-could-start-195000324.html",
@@ -1570,7 +1567,7 @@
       "is_new": false
     },
     {
-      "id": "src_236",
+      "id": "src_244",
       "title": "2-Year Treasury Yield Drops to 4.56%, Signaling Softer Fed Bets",
       "publisher": "247WallSt",
       "url": "https://247wallst.com/cards/the-2-year-yield-the-market-s-cleanest-read-on-fed-policy-e-macro-release-01m6fbbt3mvmnwjxwxfgvckrcv",
@@ -1590,7 +1587,7 @@
       "is_new": false
     },
     {
-      "id": "src_237",
+      "id": "src_245",
       "title": "News about Fed",
       "publisher": "Upside",
       "url": "https://upside.pandobit.com/en/news/topic/fed/",
@@ -1610,7 +1607,7 @@
       "is_new": false
     },
     {
-      "id": "src_001",
+      "id": "src_003",
       "title": "US Fed Funds Interest Rate: Latest Updates and Trends",
       "publisher": "Growbeansprout",
       "url": "https://growbeansprout.com/tools/fedwatch",
@@ -1630,7 +1627,7 @@
       "is_new": false
     },
     {
-      "id": "src_238",
+      "id": "src_246",
       "title": "December 2026 Fed Combo \u00b7 Rate and Dissents",
       "publisher": "Octagon",
       "url": "https://www.octagonai.co/markets/economics/fed/december-2026-fed-combo-rate-and-dissents/",
@@ -1650,7 +1647,7 @@
       "is_new": false
     },
     {
-      "id": "src_184",
+      "id": "src_193",
       "title": "Daily Treasury Par Yield Curve Rates",
       "publisher": "U.S. Department of the Treasury",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve",
@@ -1670,7 +1667,7 @@
       "is_new": false
     },
     {
-      "id": "src_250",
+      "id": "src_258",
       "title": "Treasury Yields Little Changed in Asian Trade Ahead of Midterms, Key Data This Week",
       "publisher": "Morningstar",
       "url": "https://www.morningstar.com/news/dow-jones/20261102833/treasury-yields-little-changed-in-asian-trade-ahead-of-midterms-key-data-this-week",
@@ -1690,7 +1687,7 @@
       "is_new": false
     },
     {
-      "id": "src_239",
+      "id": "src_247",
       "title": "U.S. Treasury Yields Nudge Higher as AI Fears Ebb",
       "publisher": "The Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-yields-nudge-higher-as-ai-fears-ebb/printarticle/135052005.cms",
@@ -1710,7 +1707,7 @@
       "is_new": false
     },
     {
-      "id": "src_244",
+      "id": "src_252",
       "title": "Minutes of the Federal Open Market Committee, September 15\u201316, 2026",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm",
@@ -1725,11 +1722,12 @@
       "evidence_text": "The minutes reported PCE inflation of 3.8 percent in August, unemployment at 4.1 percent, and participants seeing insufficient recent progress toward lower inflation alongside a labor market near maximum employment.",
       "why_it_matters": "Elevated inflation and a stable-to-strengthening labor market point toward fewer cuts and greater policy restraint.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-11-04T18:46:59+00:00",
       "is_new": false
     },
     {
-      "id": "src_030",
+      "id": "src_037",
       "title": "Fed Hikes Rates, Signals More Aggressive Path",
       "publisher": "Charles Schwab",
       "url": "https://www.schwab.com/learn/story/fomc-meeting",
@@ -1749,7 +1747,7 @@
       "is_new": false
     },
     {
-      "id": "src_199",
+      "id": "src_207",
       "title": "Wage and Income Growth Expectations Before, During, and After the Pandemic Period",
       "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/econres/notes/feds-notes/2026-index.htm",
@@ -1769,7 +1767,7 @@
       "is_new": false
     },
     {
-      "id": "src_234",
+      "id": "src_242",
       "title": "Job Openings and Labor Turnover Survey",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
@@ -1789,7 +1787,7 @@
       "is_new": false
     },
     {
-      "id": "src_225",
+      "id": "src_233",
       "title": "The Federal Reserve Isn't the Only Central Bank To Hike Rates in 2026",
       "publisher": "J.P. Morgan",
       "url": "https://www.jpmorgan.com/insights/markets-and-economy/economy/central-bank-rate-hikes-2026-what-global-tightening-means-for-investors",
@@ -1809,7 +1807,7 @@
       "is_new": false
     },
     {
-      "id": "src_240",
+      "id": "src_248",
       "title": "What\u2019s the Fed\u2019s Next Move?",
       "publisher": "J.P. Morgan Global Research",
       "url": "https://www.jpmorgan.com/insights/global-research/economy/fed-rate-cuts",
@@ -1829,7 +1827,7 @@
       "is_new": false
     },
     {
-      "id": "src_241",
+      "id": "src_249",
       "title": "Federal Funds Effective Rate",
       "publisher": "Federal Reserve Bank of St. Louis FRED",
       "url": "https://fred.stlouisfed.org/series/RIFSPFFNB",
@@ -1849,7 +1847,7 @@
       "is_new": false
     },
     {
-      "id": "src_226",
+      "id": "src_234",
       "title": "Quarterly Refunding Statement of the Assistant Secretary for Financial Markets",
       "publisher": "U.S. Department of the Treasury",
       "url": "https://home.treasury.gov/news/press-releases/sb0678/",
@@ -1869,7 +1867,7 @@
       "is_new": false
     },
     {
-      "id": "src_224",
+      "id": "src_232",
       "title": "What to Expect From the October Jobs Report",
       "publisher": "Kiplinger",
       "url": "https://www.kiplinger.com/investing/economy/jobs-report-october-2026-what-to-expect",
@@ -1889,10 +1887,10 @@
       "is_new": false
     },
     {
-      "id": "src_054",
-      "title": "Employment Situation \u2014 November 2026",
+      "id": "src_062",
+      "title": "Employment Situation News Release \u2013 November 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
-      "url": "https://www.bls.gov/news.release/empsit.htm",
+      "url": "https://www.bls.gov/NEWS.RELEASE/EMPSIT.HTM",
       "published_at": "2026-12-04T08:30:00-05:00",
       "bucket": "employment",
       "direction": "easing",
@@ -1901,14 +1899,14 @@
       "confidence": "high",
       "claim_type": "official_data",
       "event_key": "2026_11_employment_situation_release",
-      "evidence_text": "Nonfarm payroll employment fell by 6,000 in November, the unemployment rate was 4.0 percent, and average hourly earnings increased 0.2 percent month over month and 3.0 percent over 12 months.",
-      "why_it_matters": "A flat-to-negative payroll outcome with contained wage growth signals labor-market cooling and supports an easing-oriented Federal Reserve reaction function.",
+      "evidence_text": "Nonfarm payroll employment fell by 6,000 in November, the unemployment rate remained 4.0 percent, and employment was little changed across major industries.",
+      "why_it_matters": "A stalled labor market reduces demand-driven inflation pressure and supports further policy easing if weakness persists.",
       "official": true,
       "first_seen_at": "2026-11-05T18:54:31+00:00",
       "is_new": false
     },
     {
-      "id": "src_227",
+      "id": "src_235",
       "title": "What To Expect From Friday's Jobs Report",
       "publisher": "Investopedia",
       "url": "https://www.investopedia.com/what-to-expect-from-friday-jobs-report-fed-interest-rates-12214148",
@@ -1928,7 +1926,7 @@
       "is_new": false
     },
     {
-      "id": "src_251",
+      "id": "src_259",
       "title": "FEDS 2026-071: How Firms Form Beliefs and the Implications for Inflation",
       "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/econres/feds/2026.htm",
@@ -1948,7 +1946,7 @@
       "is_new": false
     },
     {
-      "id": "src_218",
+      "id": "src_226",
       "title": "Current Employment Statistics",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/ces/",
@@ -1968,7 +1966,7 @@
       "is_new": false
     },
     {
-      "id": "src_200",
+      "id": "src_208",
       "title": "Fed's Hammack, Barkin favor gradual rate-hike path",
       "publisher": "Reuters",
       "url": "https://finance.yahoo.com/economy/policy/articles/feds-hammack-favors-gradual-rate-135118553.html",
@@ -1988,7 +1986,7 @@
       "is_new": false
     },
     {
-      "id": "src_242",
+      "id": "src_250",
       "title": "U.S. Financial Conditions: Tighter, But Not Tight",
       "publisher": "TD Economics",
       "url": "https://economics.td.com/us-financial-conditions",
@@ -2008,7 +2006,7 @@
       "is_new": false
     },
     {
-      "id": "src_228",
+      "id": "src_236",
       "title": "Selected Interest Rates (Daily) - H.15",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/releases//h15/default.htm",
@@ -2028,8 +2026,8 @@
       "is_new": false
     },
     {
-      "id": "src_207",
-      "title": "Employment Situation News Release - 2026 M10 Results",
+      "id": "src_215",
+      "title": "Employment Situation News Release \u2014 October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
       "published_at": "2026-11-06T08:30:00-05:00",
@@ -2040,15 +2038,15 @@
       "confidence": "high",
       "claim_type": "official_data",
       "event_key": "2026_10_employment_situation_release",
-      "evidence_text": "October's unemployment rate changed little at 4.1%, according to the official labor-market release.",
-      "why_it_matters": "A broadly stable unemployment rate gives the Federal Reserve limited reason to accelerate easing or resume tightening on labor-market grounds alone.",
+      "evidence_text": "October payrolls increased by 165,000, unemployment was 4.1 percent, and average hourly earnings increased 0.4 percent from the prior month.",
+      "why_it_matters": "Job creation remained positive, while relatively firm monthly wage growth provides a mixed signal for the Fed\u2019s reaction function.",
       "official": true,
       "first_seen_at": "2026-11-06T18:17:12+00:00",
       "is_new": false
     },
     {
-      "id": "src_055",
-      "title": "Employment Situation Summary - 2026 M11 Results",
+      "id": "src_063",
+      "title": "Employment Situation Summary \u2014 November 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
       "published_at": "2026-12-04T08:30:00-05:00",
@@ -2059,14 +2057,14 @@
       "confidence": "high",
       "claim_type": "official_data",
       "event_key": "2026_11_employment_situation_release",
-      "evidence_text": "Nonfarm payroll employment fell by 6,000 in November, unemployment was 4.0%, and employment across major industries showed little or no change.",
-      "why_it_matters": "A stalled labor market reduces demand-driven inflation pressure and supports further rate cuts, provided inflation remains contained.",
+      "evidence_text": "Nonfarm payroll employment fell by 6,000 in November, the unemployment rate was 4.0 percent, and average hourly earnings rose 0.2 percent month over month.",
+      "why_it_matters": "Stagnant payrolls and modest wage growth indicate labor-market cooling, supporting additional policy easing unless inflation pressures offset the signal.",
       "official": true,
       "first_seen_at": "2026-11-06T18:17:12+00:00",
       "is_new": false
     },
     {
-      "id": "src_208",
+      "id": "src_216",
       "title": "The Employment Situation - October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.dol.gov/newsroom/economicdata/empsit_11062026.pdf",
@@ -2081,11 +2079,12 @@
       "evidence_text": "Payroll employment increased by 165,000 in October, unemployment was 4.1 percent, and average hourly earnings rose 0.4 percent month over month and 3.1 percent year over year.",
       "why_it_matters": "Strong job creation and firm wage growth reduce the urgency for rate cuts and could keep policy restrictive if inflation remains elevated.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-11-06T18:17:12+00:00",
       "is_new": false
     },
     {
-      "id": "src_212",
+      "id": "src_220",
       "title": "US Treasuries Stumble as Strong Labor Market Lifts Fed-Hike Bets",
       "publisher": "Bloomberg via Yahoo Finance",
       "url": "https://finance.yahoo.com/economy/policy/articles/us-treasuries-stumble-strong-labor-134733867.html",
@@ -2105,7 +2104,7 @@
       "is_new": false
     },
     {
-      "id": "src_219",
+      "id": "src_227",
       "title": "Richmond Fed's Barkin Says he Expects More Rate Hikes But Unsure About How Many or When",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/economy/policy/articles/richmond-feds-barkin-says-expects-153940698.html",
@@ -2125,7 +2124,7 @@
       "is_new": false
     },
     {
-      "id": "src_213",
+      "id": "src_221",
       "title": "Williams Says Fed Should Gather Data to Judge Price Risks",
       "publisher": "Bloomberg via Yahoo Finance",
       "url": "https://ca.finance.yahoo.com/news/williams-says-fed-gather-data-103153007.html",
@@ -2145,7 +2144,7 @@
       "is_new": false
     },
     {
-      "id": "src_252",
+      "id": "src_260",
       "title": "Key Interest Rates",
       "publisher": "The Wall Street Journal",
       "url": "https://www.wsj.com/market-data/bonds/keyinterestrates",
@@ -2165,7 +2164,7 @@
       "is_new": false
     },
     {
-      "id": "src_262",
+      "id": "src_270",
       "title": "Employment Cost Index \u2014 September 2026",
       "publisher": "U.S. Department of Labor",
       "url": "https://www.dol.gov/newsroom/economicdata/eci_10302026.pdf",
@@ -2185,7 +2184,7 @@
       "is_new": false
     },
     {
-      "id": "src_283",
+      "id": "src_291",
       "title": "Inflation Hits Highest Since May as Energy Prices Surge",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/economy/articles/inflation-hits-highest-since-may-123148009.html",
@@ -2205,7 +2204,7 @@
       "is_new": false
     },
     {
-      "id": "src_312",
+      "id": "src_319",
       "title": "October FOMC Decision: Fed on Hold, But Not Done",
       "publisher": "The Conference Board",
       "url": "https://www.conference-board.org/research/global-economy-briefs/fomc-insights-october-2026",
@@ -2225,7 +2224,7 @@
       "is_new": false
     },
     {
-      "id": "src_229",
+      "id": "src_237",
       "title": "Financial Markets",
       "publisher": "Marcus & Millichap",
       "url": "https://www.marcusmillichap.com/research/research-brief/2026/11/research-brief-november-financial-markets",
@@ -2245,7 +2244,7 @@
       "is_new": false
     },
     {
-      "id": "src_214",
+      "id": "src_222",
       "title": "October CPI Forecasts Show Inflation Softening, but December Rate Hike Still Looks Likely",
       "publisher": "Morningstar",
       "url": "https://www.morningstar.com/economy/october-cpi-forecasts-show-inflation-softening-december-rate-hike-still-looks-likely",
@@ -2265,7 +2264,7 @@
       "is_new": false
     },
     {
-      "id": "src_215",
+      "id": "src_223",
       "title": "Federal Reserve Board Calendar: November 2026",
       "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-november.htm",
@@ -2285,7 +2284,7 @@
       "is_new": false
     },
     {
-      "id": "src_313",
+      "id": "src_320",
       "title": "FOMC statement, October 28, 2026",
       "publisher": "Board of Governors of the Federal Reserve System",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press-fomc.htm",
@@ -2305,7 +2304,7 @@
       "is_new": false
     },
     {
-      "id": "src_230",
+      "id": "src_238",
       "title": "Report to the Secretary of the Treasury from the Treasury Borrowing Advisory Committee",
       "publisher": "U.S. Department of the Treasury",
       "url": "https://home.treasury.gov/news/press-releases/sb0679",
@@ -2325,7 +2324,7 @@
       "is_new": false
     },
     {
-      "id": "src_185",
+      "id": "src_194",
       "title": "Fed seen sticking to December rate hike after jobs data",
       "publisher": "Reuters",
       "url": "https://finance.yahoo.com/economy/policy/articles/traders-raise-bets-fed-rate-134402668.html",
@@ -2345,7 +2344,7 @@
       "is_new": false
     },
     {
-      "id": "src_201",
+      "id": "src_209",
       "title": "US Fed rate hike in December faces uncertainty as jobs surge, but CPI and oil hold the key",
       "publisher": "Financial Express",
       "url": "https://www.financialexpress.com/market/global-markets/us-fed-rate-hike-in-december-faces-uncertainty-as-jobs-surge-but-cpi-and-oil-hold-the-key/4380071/",
@@ -2365,7 +2364,7 @@
       "is_new": false
     },
     {
-      "id": "src_205",
+      "id": "src_213",
       "title": "Midterm results may add uncertainty to the Fed's next rate decision",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/economy/policy/articles/midterm-results-may-add-uncertainty-135000425.html",
@@ -2385,7 +2384,7 @@
       "is_new": false
     },
     {
-      "id": "src_253",
+      "id": "src_261",
       "title": "CIO Notebook: Fed Holds Rates Steady, Cites the Need for More Information",
       "publisher": "Neuberger Berman",
       "url": "https://www.nb.com/insights/cio-notebook-fed-holds-rates-steady-cites-the-need-for-more-information",
@@ -2405,7 +2404,7 @@
       "is_new": false
     },
     {
-      "id": "src_231",
+      "id": "src_239",
       "title": "Minutes of the Meeting of the Treasury Borrowing Advisory Committee November 3, 2026",
       "publisher": "U.S. Department of the Treasury",
       "url": "https://home.treasury.gov/news/press-releases/sb0680/",
@@ -2425,26 +2424,26 @@
       "is_new": false
     },
     {
-      "id": "src_186",
+      "id": "src_203",
       "title": "Speech by Governor Waller on the economic outlook",
-      "publisher": "Federal Reserve",
+      "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
-      "published_at": "2026-11-10T00:00:00Z",
+      "published_at": "2026-11-10T00:00:00-05:00",
       "bucket": "fed_communications",
       "direction": "tightening",
       "score": 2,
       "importance": "high",
       "confidence": "high",
       "claim_type": "documented_fact",
-      "event_key": "2026_11_waller_economic_outlook_speech",
-      "evidence_text": "Governor Waller said employment was near the maximum-employment goal and indicated support for a 25-basis-point rate increase at the December meeting.",
-      "why_it_matters": "Support for another hike while employment is near target signals that inflation control outweighs additional labor-market support.",
+      "event_key": "2026_11_10_waller_economic_outlook",
+      "evidence_text": "Governor Waller said he would support a 25-basis-point December hike even if October inflation improved, and indicated that a 50-basis-point move could be considered if core CPI remained around 0.3% month over month or higher.",
+      "why_it_matters": "The stated policy threshold directly links persistent inflation to fewer cuts and potential additional tightening.",
       "official": true,
       "first_seen_at": "2026-11-10T18:46:16+00:00",
       "is_new": false
     },
     {
-      "id": "src_178",
+      "id": "src_187",
       "title": "Consumer Price Index News Release - 2026 M10 Results",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
@@ -2464,7 +2463,7 @@
       "is_new": false
     },
     {
-      "id": "src_195",
+      "id": "src_202",
       "title": "Economic and monetary policy outlook",
       "publisher": "Federal Reserve Bank of Dallas",
       "url": "https://www.dallasfed.org/news/speeches/logan/2026/lkl261110",
@@ -2484,7 +2483,7 @@
       "is_new": false
     },
     {
-      "id": "src_198",
+      "id": "src_206",
       "title": "Fed should move policy with care as it responds to inflation, Barkin says",
       "publisher": "Reuters",
       "url": "https://finance.yahoo.com/economy/policy/articles/fed-move-policy-care-responds-170534763.html",
@@ -2504,7 +2503,7 @@
       "is_new": false
     },
     {
-      "id": "src_187",
+      "id": "src_195",
       "title": "Fed to raise rates once more in December as inflation risks stay high: Reuters poll",
       "publisher": "Reuters",
       "url": "https://www.reuters.com/business/poll-fed-raise-rates-once-more-december-inflation-risks-stay-high-2026-11-10/",
@@ -2524,7 +2523,7 @@
       "is_new": false
     },
     {
-      "id": "src_220",
+      "id": "src_228",
       "title": "U.S. Bank Economic Outlook: November 2026",
       "publisher": "U.S. Bank",
       "url": "https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/november-26-economics.pdf",
@@ -2544,7 +2543,7 @@
       "is_new": false
     },
     {
-      "id": "src_188",
+      "id": "src_196",
       "title": "Treasury yields: Traders digest inflation data, Waller remarks",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/10/us-bonds-treasurys-yields.html",
@@ -2564,7 +2563,7 @@
       "is_new": false
     },
     {
-      "id": "src_202",
+      "id": "src_210",
       "title": "Treasury yields rise as investors await October CPI and ...",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/09/us-treasurys-bonds-yields.html",
@@ -2584,7 +2583,7 @@
       "is_new": false
     },
     {
-      "id": "src_189",
+      "id": "src_197",
       "title": "Fed's Waller plans to support at least a quarter-point rate ...",
       "publisher": "Reuters",
       "url": "https://www.sacbee.com/news/business/article318008671.html",
@@ -2604,7 +2603,7 @@
       "is_new": false
     },
     {
-      "id": "src_209",
+      "id": "src_217",
       "title": "Table A-15. Alternative measures of labor underutilization",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/empsit.t15.htm",
@@ -2624,7 +2623,7 @@
       "is_new": false
     },
     {
-      "id": "src_179",
+      "id": "src_188",
       "title": "Real Earnings Summary - 2026 M10 Results",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/realer.nr0.htm",
@@ -2644,10 +2643,10 @@
       "is_new": false
     },
     {
-      "id": "src_014",
-      "title": "Consumer Price Index News Release \u2014 November 2026",
+      "id": "src_018",
+      "title": "Consumer Price Index News Release: November 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
-      "url": "https://www.bls.gov/news.Release/cpi.htm",
+      "url": "https://www.bls.gov/news.release/cpi.htm",
       "published_at": "2026-12-10T08:30:00-05:00",
       "bucket": "inflation",
       "direction": "easing",
@@ -2656,15 +2655,14 @@
       "confidence": "high",
       "claim_type": "official_data",
       "event_key": "2026_11_cpi_release",
-      "evidence_text": "Headline CPI fell 0.1% month over month in November, while core CPI rose 0.2% and measured 2.9% over the year.",
-      "why_it_matters": "Softer headline inflation supports additional easing, although persistent core inflation above target limits the strength of the signal.",
+      "evidence_text": "Headline CPI fell 0.1% month over month in November, while prices were 3.7% higher than a year earlier.",
+      "why_it_matters": "Softer monthly headline inflation reduces near-term pressure for additional tightening, although the elevated annual rate limits the easing signal.",
       "official": true,
-      "collected_at": "2026-12-16T05:10:18+00:00",
       "first_seen_at": "2026-11-11T18:50:29+00:00",
       "is_new": false
     },
     {
-      "id": "src_190",
+      "id": "src_198",
       "title": "Speech by Vice Chair for Supervision Bowman on the U.S. economy and considerations for monetary policy",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm",
@@ -2684,7 +2682,7 @@
       "is_new": false
     },
     {
-      "id": "src_180",
+      "id": "src_189",
       "title": "Consumer Price Index \u2014 October 2026",
       "publisher": "U.S. Department of Labor",
       "url": "https://www.dol.gov/newsroom/economicdata/cpi_11102026.pdf",
@@ -2704,7 +2702,7 @@
       "is_new": false
     },
     {
-      "id": "src_171",
+      "id": "src_180",
       "title": "Fed rate hike odds in December at 88% after hot CPI",
       "publisher": "Yahoo Finance",
       "url": "https://finance.yahoo.com/economy/policy/articles/fed-rate-hike-odds-december-035134676.html",
@@ -2724,7 +2722,7 @@
       "is_new": false
     },
     {
-      "id": "src_172",
+      "id": "src_181",
       "title": "Bond yields spike most since tariff meltdown on rate-hike bets",
       "publisher": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-11-10/treasuries-slide-as-hot-us-inflation-cements-december-rate-bets",
@@ -2744,7 +2742,7 @@
       "is_new": false
     },
     {
-      "id": "src_173",
+      "id": "src_182",
       "title": "Economic Outlook",
       "publisher": "Federal Reserve Bank of Philadelphia",
       "url": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Institutional/speeches/paulson/2026/261110-81st-Annual-Field-Meeting-Capstone-Speech.pdf",
@@ -2764,7 +2762,7 @@
       "is_new": false
     },
     {
-      "id": "src_221",
+      "id": "src_229",
       "title": "Treasury Presentation to TBAC",
       "publisher": "U.S. Department of the Treasury",
       "url": "https://home.treasury.gov/system/files/221/CombinedChargesforArchivesQ42026.pdf",
@@ -2784,46 +2782,45 @@
       "is_new": false
     },
     {
-      "id": "src_015",
-      "title": "Consumer Price Index Summary",
+      "id": "src_019",
+      "title": "Consumer Price Index Summary - November 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
       "published_at": "2026-12-10T08:30:00-05:00",
       "bucket": "inflation",
-      "direction": "tightening",
-      "score": 1,
+      "direction": "neutral",
+      "score": 0,
       "importance": "high",
       "confidence": "high",
       "claim_type": "official_data",
       "event_key": "2026_11_cpi_release",
-      "evidence_text": "Headline CPI fell 0.1% month over month in November after increases of 0.4% in October and 0.6% in September, while twelve-month inflation was 3.7% and core CPI rose 0.2% monthly.",
-      "why_it_matters": "The monthly moderation supports some easing, but inflation remaining well above the Federal Reserve\u2019s 2% objective and persistent core gains argue for fewer near-term cuts.",
+      "evidence_text": "Headline CPI fell 0.1% month over month in November after rising 0.4% in October, while twelve-month inflation was 3.7% and core CPI rose 0.2% month over month.",
+      "why_it_matters": "The monthly moderation supports patience on further tightening, but inflation remaining materially above the 2% objective limits the case for rapid additional easing.",
       "official": true,
       "first_seen_at": "2026-11-12T19:03:03+00:00",
       "is_new": false
     },
     {
-      "id": "src_191",
-      "title": "Speech by Vice Chair for Supervision Bowman on the U.S. economy",
+      "id": "src_004",
+      "title": "Speech by Vice Chair for Supervision Bowman on cross currents in the U.S. economy and outlook for monetary policy",
       "publisher": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/speech/files/bowman20261110a.pdf",
-      "published_at": "2026-11-10T00:00:00Z",
-      "bucket": "inflation",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "published_at": "2026-12-16T00:00:00Z",
+      "bucket": "fed_communications",
       "direction": "tightening",
-      "score": 2,
+      "score": 1,
       "importance": "high",
       "confidence": "high",
       "claim_type": "documented_fact",
-      "event_key": "2026_11_10_bowman_speech",
-      "evidence_text": "Bowman described September employment-cost-index wages and October average hourly earnings as rising 3.1 percent year over year and indicated that October core PCE inflation likely increased to 3.3 percent.",
-      "why_it_matters": "Firm wage growth alongside higher core inflation supports delaying additional cuts.",
+      "event_key": "2026_12_16_bowman_speech",
+      "evidence_text": "Vice Chair Bowman reported November core PCE inflation at 3.4%, headline inflation at 3.7%, and slower wage growth alongside falling market-based inflation expectations.",
+      "why_it_matters": "The inflation overshoot supports fewer cuts, while softer wages and declining expectations provide partial counterweights to a fully tightening interpretation.",
       "official": true,
-      "collected_at": "2026-11-27T20:11:42+00:00",
       "first_seen_at": "2026-11-12T19:03:03+00:00",
       "is_new": false
     },
     {
-      "id": "src_174",
+      "id": "src_183",
       "title": "The 2-Year Treasury Yield Just Had Its Biggest Jump in 19 Months",
       "publisher": "247WallSt",
       "url": "https://247wallst.com/investing/2026/11/11/the-2-year-treasury-yield-just-had-its-biggest-jump-in-19-months/",
@@ -2843,7 +2840,7 @@
       "is_new": false
     },
     {
-      "id": "src_175",
+      "id": "src_184",
       "title": "2-Year Treasury Yield Climbs to 4.56%, Signaling Less Fed Easing Ahead",
       "publisher": "247WallSt",
       "url": "https://247wallst.com/cards/the-2-year-the-maturity-that-tracks-fed-expectations-most-c-macro-release-01m73yhfxynregpbmyt6c12g0d",
@@ -2863,7 +2860,7 @@
       "is_new": false
     },
     {
-      "id": "src_254",
+      "id": "src_262",
       "title": "US Employment Report (Oct. 2026)",
       "publisher": "Capital Economics",
       "url": "https://www.capitaleconomics.com/publications/us-rapid-response/us-employment-report-oct-2026",
@@ -2883,7 +2880,7 @@
       "is_new": false
     },
     {
-      "id": "src_203",
+      "id": "src_211",
       "title": "Flash Insights: Labor Resilience, Inflation Risks Persist",
       "publisher": "Franklin Templeton",
       "url": "https://www.franklintempleton.lu/articles/2026/fixed-income/flash-insights-labor-resilience-inflation-risks-persist",
@@ -2903,7 +2900,7 @@
       "is_new": false
     },
     {
-      "id": "src_192",
+      "id": "src_199",
       "title": "Rate-hike debate ignited by Fed officials as CPI comes in hot",
       "publisher": "The News & Observer",
       "url": "https://www.newsobserver.com/news/business/article318022844.html",
@@ -2923,7 +2920,7 @@
       "is_new": false
     },
     {
-      "id": "src_204",
+      "id": "src_212",
       "title": "Treasuries Fall Before Auction as Investors Regain Risk Appetite",
       "publisher": "Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-11-09/treasuries-fall-before-auction-as-investors-regain-risk-appetite",
@@ -2943,7 +2940,7 @@
       "is_new": false
     },
     {
-      "id": "src_176",
+      "id": "src_185",
       "title": "Market Quick Take - US Treasury yields rip higher",
       "publisher": "Saxo Bank",
       "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---us-treasury-yields-rip-higher---11-november-2026-11112026",
@@ -2963,7 +2960,7 @@
       "is_new": false
     },
     {
-      "id": "src_181",
+      "id": "src_190",
       "title": "Real Earnings \u2014 October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.dol.gov/newsroom/economicdata/realer_11102026.pdf",
@@ -2983,7 +2980,7 @@
       "is_new": false
     },
     {
-      "id": "src_314",
+      "id": "src_321",
       "title": "The Fed - Monetary Policy: Beige Book",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202610-summary.htm",
@@ -3003,7 +3000,7 @@
       "is_new": false
     },
     {
-      "id": "src_167",
+      "id": "src_176",
       "title": "Swiss Franc futures tumble to worst day since March",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/11/11/swiss-franc-futures-tumble-to-worst-day-since-march-11-11-26.html",
@@ -3023,7 +3020,7 @@
       "is_new": false
     },
     {
-      "id": "src_168",
+      "id": "src_177",
       "title": "2-Year T-Note futures hit 1-month low as yields climb",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/11/12/2-year-t-note-futures-hit-1-month-low-as-yields-climb-11-12-26.html",
@@ -3043,7 +3040,7 @@
       "is_new": false
     },
     {
-      "id": "src_160",
+      "id": "src_168",
       "title": "10-Year T-Note futures slip as rate hike expectations firm",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/11/11/10-year-t-note-futures-slip-as-rate-hike-expectations-firm-11-1.html",
@@ -3063,7 +3060,7 @@
       "is_new": false
     },
     {
-      "id": "src_031",
+      "id": "src_038",
       "title": "US: FOMC Announcement",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/education/events/econoday/625342",
@@ -3078,11 +3075,12 @@
       "evidence_text": "The FOMC raised the target range by 25 basis points to 4.00%\u20134.25% and its projections showed two 2027 hikes with a 4.6% median year-end policy rate.",
       "why_it_matters": "An implemented hike and a higher projected policy path indicate the reaction function has shifted decisively toward restraining inflation rather than extending an easing cycle.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-11-13T18:41:08+00:00",
       "is_new": false
     },
     {
-      "id": "src_255",
+      "id": "src_263",
       "title": "Economy Statement for the Treasury Borrowing Advisory Committee",
       "publisher": "U.S. Department of the Treasury",
       "url": "https://home.treasury.gov/news/press-releases/sb0676/",
@@ -3102,7 +3100,7 @@
       "is_new": false
     },
     {
-      "id": "src_092",
+      "id": "src_101",
       "title": "Unemployment Insurance Weekly Claims Report \u2014 Week Ending November 21, 2026",
       "publisher": "U.S. Department of Labor",
       "url": "https://www.dol.gov/newsroom/releases/?page",
@@ -3122,7 +3120,7 @@
       "is_new": false
     },
     {
-      "id": "src_072",
+      "id": "src_080",
       "title": "Job Openings and Labor Turnover Summary - October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
@@ -3142,7 +3140,7 @@
       "is_new": false
     },
     {
-      "id": "src_005",
+      "id": "src_009",
       "title": "Federal Reserve Board 2026 Speeches",
       "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/speech/2026-speeches.htm",
@@ -3157,11 +3155,12 @@
       "evidence_text": "The Federal Reserve speech calendar lists a December 15 address on monetary policy amid frequent and complex shocks.",
       "why_it_matters": "The scheduled communication may clarify the reaction function, but the calendar entry alone does not establish a policy direction.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-11-16T21:11:32+00:00",
       "is_new": false
     },
     {
-      "id": "src_291",
+      "id": "src_299",
       "title": "FOMC Press Conference and Statement",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/newsevents.htm",
@@ -3181,7 +3180,7 @@
       "is_new": false
     },
     {
-      "id": "src_131",
+      "id": "src_140",
       "title": "U.S. Treasuries Market Commentary November",
       "publisher": "Greystone",
       "url": "https://www.greystone.com/insights/u-s-treasuries-market-commentary-november/",
@@ -3201,7 +3200,7 @@
       "is_new": false
     },
     {
-      "id": "src_193",
+      "id": "src_200",
       "title": "Goldman adds another rate hike to Fed outlook after hot inflation data",
       "publisher": "Reuters",
       "url": "https://www.charlotteobserver.com/news/nation-world/national/article318025634.html",
@@ -3221,7 +3220,7 @@
       "is_new": false
     },
     {
-      "id": "src_222",
+      "id": "src_230",
       "title": "Monthly Economic Outlook",
       "publisher": "U.S. Bank",
       "url": "https://www.usbank.com/corporate-and-commercial-banking/insights/economy/outlook/monthly.html",
@@ -3241,7 +3240,7 @@
       "is_new": false
     },
     {
-      "id": "src_161",
+      "id": "src_169",
       "title": "U.S., Eurozone Bond Yields Rise But Two-Year Treasury Stabilizes",
       "publisher": "Morningstar",
       "url": "https://www.morningstar.com/news/dow-jones/202611133118/us-eurozone-bond-yields-rise-but-two-year-treasury-stabilizes-update",
@@ -3261,7 +3260,7 @@
       "is_new": false
     },
     {
-      "id": "src_162",
+      "id": "src_170",
       "title": "Upward Pressure Remains in Treasury Yields Even as Two-Year Yield Stabilizes",
       "publisher": "Morningstar/Dow Jones",
       "url": "https://www.morningstar.com/news/dow-jones/202611131722/upward-pressure-remains-in-treasury-yields-even-as-two-year-yield-stabilizes",
@@ -3281,7 +3280,7 @@
       "is_new": false
     },
     {
-      "id": "src_216",
+      "id": "src_224",
       "title": "Third Quarter 2026, Preliminary",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/prod2.nr0.htm",
@@ -3301,7 +3300,7 @@
       "is_new": false
     },
     {
-      "id": "src_196",
+      "id": "src_204",
       "title": "Fed officials open door to a half-percentage-point rate hike as inflation worsens",
       "publisher": "Reuters",
       "url": "https://www.reuters.com/business/finance/investors-boost-odds-half-point-fed-hike-core-cpi-rise-meets-wallers-bar-2026-11-10/",
@@ -3321,7 +3320,7 @@
       "is_new": false
     },
     {
-      "id": "src_151",
+      "id": "src_160",
       "title": "Inflation Nowcasting",
       "publisher": "Federal Reserve Bank of Cleveland",
       "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting",
@@ -3341,26 +3340,26 @@
       "is_new": false
     },
     {
-      "id": "src_154",
+      "id": "src_171",
       "title": "Speech by Vice Chair Jefferson on new technology, old questions: productivity puzzles and the macroeconomy",
-      "publisher": "Federal Reserve Board",
+      "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm",
-      "published_at": "2026-11-13T16:00:00Z",
+      "published_at": "2026-11-13T00:00:00Z",
       "bucket": "fed_communications",
       "direction": "tightening",
       "score": 1,
-      "importance": "medium",
+      "importance": "high",
       "confidence": "high",
       "claim_type": "documented_fact",
       "event_key": "2026_11_13_jefferson_speech",
-      "evidence_text": "Vice Chair Jefferson said October data remained consistent with inflation well above target and that short-term inflation expectations were elevated, although longer-term expectations remained stable.",
-      "why_it_matters": "The combination of above-target inflation and elevated near-term expectations argues for caution on additional rate cuts.",
+      "evidence_text": "Vice Chair Jefferson said core PCE inflation was 3.1% in September, October data remained well above target, and short-term inflation expectations were elevated while longer-term expectations stayed broadly anchored.",
+      "why_it_matters": "Above-target core services-related inflation and elevated near-term expectations argue for maintaining restrictive policy, although anchored long-term expectations limit the tightening signal.",
       "official": true,
       "first_seen_at": "2026-11-17T19:58:27+00:00",
       "is_new": false
     },
     {
-      "id": "src_232",
+      "id": "src_240",
       "title": "Summary of Economic Projections, September 16, 2026",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20260916.pdf",
@@ -3380,7 +3379,7 @@
       "is_new": false
     },
     {
-      "id": "src_114",
+      "id": "src_123",
       "title": "Fixed Income & Equities Markets Week in Review",
       "publisher": "Washington Trust",
       "url": "https://www.watrust.com/articles/week-in-review-november-20-2026",
@@ -3400,7 +3399,7 @@
       "is_new": false
     },
     {
-      "id": "src_223",
+      "id": "src_231",
       "title": "30 Day Federal Funds Futures Overview",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/markets/interest-rates/stirs/30-day-federal-fund.html",
@@ -3420,7 +3419,7 @@
       "is_new": false
     },
     {
-      "id": "src_169",
+      "id": "src_178",
       "title": "US Treasury yields jump on Nov 10 after hot October inflation",
       "publisher": "FactSet IQ",
       "url": "https://www.factiq.com/updates/us-treasury-yields-jump-on-nov-10-after-hot-october-inflation-2-year-at-4-73-1543",
@@ -3440,26 +3439,26 @@
       "is_new": false
     },
     {
-      "id": "src_127",
+      "id": "src_136",
       "title": "Minutes of the Federal Open Market Committee, October 27\u201328, 2026",
-      "publisher": "Federal Reserve Board",
+      "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
       "published_at": "2026-11-18T19:00:00Z",
-      "bucket": "inflation",
+      "bucket": "market_pricing",
       "direction": "tightening",
-      "score": 1,
+      "score": 2,
       "importance": "high",
       "confidence": "high",
-      "claim_type": "official_data",
-      "event_key": "2026_10_28_fomc_minutes",
-      "evidence_text": "Participants identified elevated market-based core nonhousing services inflation and underlying inflation measures above 2%, while some short-term inflation-expectation measures had increased.",
-      "why_it_matters": "Persistent core services inflation and rising short-term expectations raise the risk that policy must remain restrictive.",
+      "claim_type": "documented_fact",
+      "event_key": "2026_10_27_28_fomc_minutes",
+      "evidence_text": "The minutes reported that futures pricing assigned high probabilities to a 25-basis-point hike by year-end and two additional hikes by summer 2027.",
+      "why_it_matters": "Market pricing for multiple future hikes indicates expectations of persistent inflation pressure and a less accommodative policy path.",
       "official": true,
       "first_seen_at": "2026-11-18T19:30:07+00:00",
       "is_new": false
     },
     {
-      "id": "src_141",
+      "id": "src_150",
       "title": "Treasury yields: Traders weigh Waller comments, Fed minutes",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/18/treasury-yields-bonds-fed.html",
@@ -3479,7 +3478,7 @@
       "is_new": false
     },
     {
-      "id": "src_099",
+      "id": "src_108",
       "title": "U.S. Treasury Yields Mixed Ahead of Fed's Preferred Inflation Gauge, GDP Data Update",
       "publisher": "Morningstar/Dow Jones",
       "url": "https://www.morningstar.com/news/dow-jones/202611247742/us-treasury-yields-mixed-ahead-of-feds-preferred-inflation-gauge-gdp-data-update",
@@ -3499,7 +3498,7 @@
       "is_new": false
     },
     {
-      "id": "src_142",
+      "id": "src_151",
       "title": "Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html",
@@ -3519,7 +3518,7 @@
       "is_new": false
     },
     {
-      "id": "src_002",
+      "id": "src_007",
       "title": "Data Download Program - Preview",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/datadownload/Preview.aspx?pi=400&preview=H15/H15/RIFLGFCY02_N.B&rel=H15",
@@ -3534,11 +3533,12 @@
       "evidence_text": "The two-year Treasury yield fell from 4.83% on December 8 to 4.74% on December 11.",
       "why_it_matters": "A falling two-year yield can signal reduced expectations for future tightening, but the level remains consistent with restrictive policy conditions.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-11-18T19:30:07+00:00",
       "is_new": false
     },
     {
-      "id": "src_155",
+      "id": "src_163",
       "title": "Producer Price Index News Release \u2014 October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/ppi.nr0.htm",
@@ -3558,7 +3558,7 @@
       "is_new": false
     },
     {
-      "id": "src_163",
+      "id": "src_172",
       "title": "Speech by Vice Chair Jefferson on new technology, old questions: productivity puzzles and the macroeconomy",
       "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a1.htm",
@@ -3578,7 +3578,7 @@
       "is_new": false
     },
     {
-      "id": "src_120",
+      "id": "src_129",
       "title": "Monetary Policy amid Frequent and Complex Shocks",
       "publisher": "Board of Governors of the Federal Reserve System",
       "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
@@ -3598,7 +3598,7 @@
       "is_new": false
     },
     {
-      "id": "src_132",
+      "id": "src_141",
       "title": "Gold futures fall below $3,800 as rate hike expectations rise",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/11/18/gold-futures-fall-below-3-800-as-rate-hike-expectations-rise-1.html",
@@ -3618,7 +3618,7 @@
       "is_new": false
     },
     {
-      "id": "src_133",
+      "id": "src_142",
       "title": "10-Year T-Note futures gain as yields drop 4 bps after FOMC minutes",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/11/18/10-year-t-note-futures-gain-as-yields-drop-4-bps-after-fomc-minu.html",
@@ -3638,7 +3638,7 @@
       "is_new": false
     },
     {
-      "id": "src_153",
+      "id": "src_162",
       "title": "New Technology, Old Questions: Productivity Puzzles and the Macroeconomy",
       "publisher": "Board of Governors of the Federal Reserve System",
       "url": "https://www.federalreserve.gov/newsevents/speech/files/jefferson20261113a.pdf",
@@ -3658,7 +3658,7 @@
       "is_new": false
     },
     {
-      "id": "src_143",
+      "id": "src_152",
       "title": "Fed policymakers focused on inflation risks in October, with some seeing need for bigger rate hike",
       "publisher": "Reuters",
       "url": "https://www.sacbee.com/news/business/article318142451.html",
@@ -3678,7 +3678,7 @@
       "is_new": false
     },
     {
-      "id": "src_146",
+      "id": "src_155",
       "title": "Fed's Williams still favors tighter monetary policy, but says now is not the time for dramatic action",
       "publisher": "Reuters",
       "url": "https://www.modbee.com/news/business/article318123820.html",
@@ -3698,7 +3698,7 @@
       "is_new": false
     },
     {
-      "id": "src_165",
+      "id": "src_174",
       "title": "Fed's Collins says more rate hikes are coming",
       "publisher": "Reuters",
       "url": "https://www.heraldonline.com/news/nation-world/national/article318064289.html",
@@ -3718,8 +3718,8 @@
       "is_new": false
     },
     {
-      "id": "src_115",
-      "title": "The U.S. Economy in Global Context",
+      "id": "src_124",
+      "title": "Speech by Governor Cook on the U.S. economy in global context",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
       "published_at": "2026-11-20T00:00:00-05:00",
@@ -3729,15 +3729,15 @@
       "importance": "medium",
       "confidence": "high",
       "claim_type": "documented_fact",
-      "event_key": "2026_11_20_cook_speech",
-      "evidence_text": "Governor Cook noted that PCE inflation had remained above the 2 percent target for nearly six years and was estimated at 3.8 percent in October.",
-      "why_it_matters": "Persistent above-target inflation argues against treating policy as decisively accommodative or accelerating the easing cycle.",
+      "event_key": "2026_11_cook_economic_outlook",
+      "evidence_text": "Cook noted that PCE inflation was estimated at 3.8% year over year in October and that payrolls increased by 165,000, with hiring broadening across sectors.",
+      "why_it_matters": "Inflation materially above target combined with improving hiring supports patience or tighter policy rather than further easing.",
       "official": true,
       "first_seen_at": "2026-11-20T19:13:34+00:00",
       "is_new": false
     },
     {
-      "id": "src_148",
+      "id": "src_157",
       "title": "U.S. Treasury Yields Decline but Fed Rate-Hike Prospects in Focus",
       "publisher": "Morningstar",
       "url": "https://www.morningstar.com/news/dow-jones/20261116777/us-treasury-yields-decline-but-fed-rate-hike-prospects-in-focus",
@@ -3757,7 +3757,7 @@
       "is_new": false
     },
     {
-      "id": "src_145",
+      "id": "src_154",
       "title": "Treasury yields moderate as investors parse retail sales data",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/17/treasury-yields-bonds-inflation.html",
@@ -3777,7 +3777,7 @@
       "is_new": false
     },
     {
-      "id": "src_134",
+      "id": "src_143",
       "title": "2-Year Treasury Yield Dips to 4.83% After December Hike Bet Peaks",
       "publisher": "247WallSt",
       "url": "https://247wallst.com/cards/the-front-end-just-backed-off-5-basis-points-to-4-83-the-f-macro-release-01m7nzajdvgcnkf7qfdmfy67b2",
@@ -3797,7 +3797,7 @@
       "is_new": false
     },
     {
-      "id": "src_135",
+      "id": "src_144",
       "title": "FOMC minutes show close call over possible rate hike",
       "publisher": "American Bankers Association Banking Journal",
       "url": "https://bankingjournal.aba.com/2026/11/fomc-minutes-show-close-call-over-possible-rate-hike/",
@@ -3817,7 +3817,7 @@
       "is_new": false
     },
     {
-      "id": "src_121",
+      "id": "src_130",
       "title": "U.S. Dec. Rate Hike Odds at 95.7% as Fed Resists Bigger Move",
       "publisher": "SeDaily",
       "url": "https://en.sedaily.com/society/2026/11/19/us-dec-rate-hike-odds-at-957-percent-as-fed-resists-bigger",
@@ -3837,7 +3837,7 @@
       "is_new": false
     },
     {
-      "id": "src_045",
+      "id": "src_053",
       "title": "CME FedWatch & FOMC OIS Rate Odds",
       "publisher": "CondorEdge",
       "url": "https://www.condoredge.com/central-banks/fedwatch",
@@ -3857,7 +3857,7 @@
       "is_new": false
     },
     {
-      "id": "src_122",
+      "id": "src_131",
       "title": "Fed's Paulson backs further rate hikes",
       "publisher": "The Sacramento Bee citing Reuters",
       "url": "https://www.sacbee.com/news/business/article318166141.html",
@@ -3877,7 +3877,7 @@
       "is_new": false
     },
     {
-      "id": "src_206",
+      "id": "src_214",
       "title": "Monthly Fixed Income Monitor - November 2026",
       "publisher": "National Bank of Canada",
       "url": "https://www.nbc.ca/content/dam/bnc/taux-analyses/analyse-eco/mensuel/monthly-fixed-income-monitor.pdf",
@@ -3897,7 +3897,7 @@
       "is_new": false
     },
     {
-      "id": "src_136",
+      "id": "src_145",
       "title": "Want to earn 5% on shorter-term Treasurys again? Watch for this shift.",
       "publisher": "Morningstar",
       "url": "https://www.morningstar.com/news/marketwatch/20261118101/want-to-earn-5-on-shorter-term-treasurys-again-watch-for-this-shift",
@@ -3917,7 +3917,7 @@
       "is_new": false
     },
     {
-      "id": "src_016",
+      "id": "src_020",
       "title": "Real Earnings News Release - November 2026 Results",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/realer.htm",
@@ -3937,7 +3937,7 @@
       "is_new": false
     },
     {
-      "id": "src_147",
+      "id": "src_156",
       "title": "Real Earnings News Release - 2026 M10 Results",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/archives/realer_11102026.htm",
@@ -3957,7 +3957,7 @@
       "is_new": false
     },
     {
-      "id": "src_156",
+      "id": "src_164",
       "title": "Producer Price Index News Release - 2026 M10 Results",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/ppi.htm",
@@ -3977,7 +3977,7 @@
       "is_new": false
     },
     {
-      "id": "src_003",
+      "id": "src_008",
       "title": "H.15 Selected Interest Rates (Daily) - December 15, 2026",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/releases/H15/default.htm",
@@ -3992,11 +3992,12 @@
       "evidence_text": "The two-year Treasury constant-maturity yield was 4.72% on December 14, down from 4.83% on December 8 but still above the 4.00%-4.25% post-hike policy target range.",
       "why_it_matters": "The elevated two-year yield reflects restrictive near-term policy pricing, although its recent decline suggests some easing in expected future rates.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-11-23T17:32:20+00:00",
       "is_new": false
     },
     {
-      "id": "src_197",
+      "id": "src_205",
       "title": "Speech by Governor Waller on the economic outlook",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/newsevents/speech/files/waller20261110a.pdf",
@@ -4016,7 +4017,7 @@
       "is_new": false
     },
     {
-      "id": "src_111",
+      "id": "src_120",
       "title": "The U.S. Economy in Global Context",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/newsevents/speech/files/cook20261120a.pdf",
@@ -4036,7 +4037,7 @@
       "is_new": false
     },
     {
-      "id": "src_118",
+      "id": "src_127",
       "title": "Monetary Policy amid Frequent and Complex Shocks",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/newsevents/speech/files/jefferson20261119a.pdf",
@@ -4056,7 +4057,7 @@
       "is_new": false
     },
     {
-      "id": "src_103",
+      "id": "src_112",
       "title": "2-year Treasury yield jumps as stocks rebound, investors await New York Fed President Williams speech",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/23/treasury-yields-bonds-fed.html",
@@ -4076,7 +4077,7 @@
       "is_new": false
     },
     {
-      "id": "src_128",
+      "id": "src_137",
       "title": "Fed minutes: Officials favored holding rates steady in October, but they see hikes ahead",
       "publisher": "Yahoo Finance",
       "url": "https://au.finance.yahoo.com/news/fed-minutes-officials-favored-holding-rates-steady-in-october-but-they-see-hikes-ahead-195719301.html",
@@ -4096,7 +4097,7 @@
       "is_new": false
     },
     {
-      "id": "src_116",
+      "id": "src_125",
       "title": "Treasury yields move sharply lower as investors flee to safe havens",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/20/treasury-yields-bonds-inflation.html",
@@ -4116,7 +4117,7 @@
       "is_new": false
     },
     {
-      "id": "src_053",
+      "id": "src_061",
       "title": "Daily Treasury Rates \u2014 November 2026 CSV",
       "publisher": "U.S. Department of the Treasury",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202611?type=daily_treasury_yield_curve&field_tdr_date_value=2026&field_tdr_date_value_month=202611&page&_format=csv",
@@ -4136,7 +4137,7 @@
       "is_new": false
     },
     {
-      "id": "src_112",
+      "id": "src_121",
       "title": "State Employment and Unemployment - October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/laus.htm",
@@ -4156,7 +4157,7 @@
       "is_new": false
     },
     {
-      "id": "src_144",
+      "id": "src_153",
       "title": "Payroll employment increased by 885,000 from October 2025 to October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/ted/2026/payroll-employment-increased-by-885000-from-october-2025-to-october-2026.htm",
@@ -4176,7 +4177,7 @@
       "is_new": false
     },
     {
-      "id": "src_152",
+      "id": "src_161",
       "title": "Involuntary part-time employment rose by 339,000 to 4.8 million in October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/ted/2026/involuntary-part-time-employment-rose-by-339000-to-4-8-million-in-october-2026.htm",
@@ -4196,7 +4197,7 @@
       "is_new": false
     },
     {
-      "id": "src_170",
+      "id": "src_179",
       "title": "Job openings rate little changed at 4.5 percent in September 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/ted/2026/job-openings-rate-little-changed-at-4-5-percent-in-september-2026.htm",
@@ -4216,7 +4217,7 @@
       "is_new": false
     },
     {
-      "id": "src_117",
+      "id": "src_126",
       "title": "Real average hourly earnings unchanged in October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/ted/2026/real-average-hourly-earnings-for-all-employees-were-unchanged-in-october-2026.htm",
@@ -4236,7 +4237,7 @@
       "is_new": false
     },
     {
-      "id": "src_177",
+      "id": "src_186",
       "title": "Daily Treasury Outlook",
       "publisher": "OCBC",
       "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/gbc/pdf/daily%20treasury%20outlook/2026/dto%20111126.pdf",
@@ -4256,7 +4257,7 @@
       "is_new": false
     },
     {
-      "id": "src_104",
+      "id": "src_113",
       "title": "U.S. 2-Year Treasury Auction Shows Solid Demand",
       "publisher": "Morningstar/Dow Jones",
       "url": "https://www.morningstar.com/news/dow-jones/202611237177/us-2-year-treasury-auction-shows-solid-demand",
@@ -4276,7 +4277,7 @@
       "is_new": false
     },
     {
-      "id": "src_113",
+      "id": "src_122",
       "title": "State Employment and Unemployment Summary - October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/laus.nr0.htm",
@@ -4296,7 +4297,7 @@
       "is_new": false
     },
     {
-      "id": "src_105",
+      "id": "src_114",
       "title": "Beige Book - October 2026",
       "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261014.pdf",
@@ -4316,7 +4317,7 @@
       "is_new": false
     },
     {
-      "id": "src_137",
+      "id": "src_146",
       "title": "Federal Reserve officials divided over need for larger interest rate hikes in December",
       "publisher": "The News & Observer",
       "url": "https://www.newsobserver.com/news/business/article318136726.html",
@@ -4336,7 +4337,7 @@
       "is_new": false
     },
     {
-      "id": "src_106",
+      "id": "src_115",
       "title": "Fed Watches Inflation Picture Turn Uglier",
       "publisher": "Charles Schwab",
       "url": "https://www.schwab.com/learn/story/fed-watches-inflation-picture-turn-uglier",
@@ -4356,7 +4357,7 @@
       "is_new": false
     },
     {
-      "id": "src_107",
+      "id": "src_116",
       "title": "Fed has 'work to do' to lower inflation, Williams says",
       "publisher": "Reuters",
       "url": "https://www.sacbee.com/news/nation-world/national/article318220451.html",
@@ -4376,7 +4377,7 @@
       "is_new": false
     },
     {
-      "id": "src_108",
+      "id": "src_117",
       "title": "Fed 50 bp December hike bets fade as pause odds emerge",
       "publisher": "CoinDesk",
       "url": "https://investin.news/originals/fed-50-bp-december-hike-bets-fade",
@@ -4396,7 +4397,7 @@
       "is_new": false
     },
     {
-      "id": "src_098",
+      "id": "src_107",
       "title": "Treasuries-US yields slip as AI rally fizzles",
       "publisher": "Fidelity News / Reuters",
       "url": "https://www.fidelity.com/news/article/us-markets/202611241110RTRSNEWSCOMBINED_L6N4750YJ_1",
@@ -4416,7 +4417,7 @@
       "is_new": false
     },
     {
-      "id": "src_138",
+      "id": "src_147",
       "title": "Federal Reserve officials divided over need for larger interest rate hikes in December",
       "publisher": "Centre Daily Times",
       "url": "https://www.centredaily.com/news/business/article318136726.html",
@@ -4436,7 +4437,7 @@
       "is_new": false
     },
     {
-      "id": "src_126",
+      "id": "src_135",
       "title": "Almost all Fed policymakers saw further interest rate hikes as likely",
       "publisher": "AFP",
       "url": "https://www.afp.com/en/almost-all-fed-policymakers-saw-further-interest-rate-hikes-likely",
@@ -4456,7 +4457,7 @@
       "is_new": false
     },
     {
-      "id": "src_102",
+      "id": "src_111",
       "title": "Treasuries-US yields climb as Nvidia reinstates Huang",
       "publisher": "Reuters via Fidelity",
       "url": "https://www.fidelity.com/news/article/us-markets/202611231122RTRSNEWSCOMBINED_L6N4740SN_1",
@@ -4476,7 +4477,7 @@
       "is_new": false
     },
     {
-      "id": "src_164",
+      "id": "src_173",
       "title": "Monthly Fixed Income Market Outlook",
       "publisher": "Hong Leong Bank",
       "url": "https://www.hlb.com.my/content/dam/hlb/my/docs/pdf/Global_Markets/fixed-income-outlook/2026/12-11-2026.pdf",
@@ -4496,7 +4497,7 @@
       "is_new": false
     },
     {
-      "id": "src_233",
+      "id": "src_241",
       "title": "October 2026 Bond Market Comments",
       "publisher": "Baird Asset Management",
       "url": "https://www.bairdassetmanagement.com/insights/2026/11/october-2026-bond-market-comments/",
@@ -4516,7 +4517,7 @@
       "is_new": false
     },
     {
-      "id": "src_157",
+      "id": "src_165",
       "title": "Wholesale prices rose 0.3% in October, putting annual rate at 6.5%, the highest in nearly four years",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/13/ppi-inflation-report-october-2026.html",
@@ -4536,7 +4537,7 @@
       "is_new": false
     },
     {
-      "id": "src_062",
+      "id": "src_070",
       "title": "Fed Decision 9 December 2026: Warsh Press Conference Preview, Hike to 4.00-4.25%?",
       "publisher": "Admiral Markets",
       "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview",
@@ -4551,11 +4552,12 @@
       "evidence_text": "The report said CME FedWatch pricing after the jobs report assigned a 94.6% probability to a 25-basis-point hike and 5.4% probability to a 50-basis-point hike for the December meeting.",
       "why_it_matters": "Market pricing strongly favored a hike, indicating investors expected the Fed to respond to prevailing conditions with tighter policy rather than a cut.",
       "official": false,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-11-25T20:36:00+00:00",
       "is_new": false
     },
     {
-      "id": "src_089",
+      "id": "src_098",
       "title": "Beige Book - November 2026",
       "publisher": "Board of Governors of the Federal Reserve System",
       "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-summary.htm",
@@ -4575,7 +4577,7 @@
       "is_new": false
     },
     {
-      "id": "src_149",
+      "id": "src_158",
       "title": "The Front-End Surrender: How Hot Inflation And AI Debt Stress Reshaped the Yield Curve",
       "publisher": "FNArena",
       "url": "https://fnarena.com/2026/11/16/the-front-end-surrender-how-hot-inflation-and-ai-debt-stress-reshaped-the-yield-curve/",
@@ -4595,7 +4597,7 @@
       "is_new": false
     },
     {
-      "id": "src_109",
+      "id": "src_118",
       "title": "2-Year Treasury Yield Drops 13 Basis Points to 4.63%, Signaling a Fed Rethink",
       "publisher": "24/7 Wall St.",
       "url": "https://247wallst.com/cards/the-one-day-drop-in-the-2-year-yield-is-the-bond-market-repr-macro-release-01m85a9nem781d04rdgd3q6mj",
@@ -4615,7 +4617,7 @@
       "is_new": false
     },
     {
-      "id": "src_017",
+      "id": "src_021",
       "title": "Unemployment Insurance Weekly Claims Report \u2014 Week Ending December 5, 2026",
       "publisher": "U.S. Department of Labor",
       "url": "https://www.dol.gov/index.php/newsroom/releases?agency=39&state=All&topic=All&year=all",
@@ -4635,7 +4637,7 @@
       "is_new": false
     },
     {
-      "id": "src_101",
+      "id": "src_110",
       "title": "Producer Price Index up 6.5 percent for the year ended October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/opub/ted/2026/producer-price-index-up-6-5-percent-for-the-year-ended-october-2026.htm",
@@ -4655,7 +4657,7 @@
       "is_new": false
     },
     {
-      "id": "src_093",
+      "id": "src_102",
       "title": "PCE inflation report October 2026: Fed's preferred inflation gauge accelerated to 3.8%",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html",
@@ -4675,7 +4677,7 @@
       "is_new": false
     },
     {
-      "id": "src_094",
+      "id": "src_103",
       "title": "Fed's preferred inflation metric rose in October as final 2026 rate meeting nears",
       "publisher": "The Hill",
       "url": "https://thehill.com/business/6239346-october-pce-inflation-data/",
@@ -4695,7 +4697,7 @@
       "is_new": false
     },
     {
-      "id": "src_110",
+      "id": "src_119",
       "title": "Fed officials open door to a quicker round of rate hikes as inflation worsens",
       "publisher": "Fidelity",
       "url": "https://www.fidelity.com/news/article/default/202611101806RTRSNEWSCOMBINED_KCN3WL20O-OUSTP_1",
@@ -4715,7 +4717,7 @@
       "is_new": false
     },
     {
-      "id": "src_194",
+      "id": "src_201",
       "title": "Hot October CPI Strengthens the Case for Further Fed Tightening",
       "publisher": "The Conference Board",
       "url": "https://www.conference-board.org/research/global-economy-briefs/cpi-insights-october-2026",
@@ -4735,7 +4737,7 @@
       "is_new": false
     },
     {
-      "id": "src_123",
+      "id": "src_132",
       "title": "Fed rate-cut hopes for 2027 take a stunning turn",
       "publisher": "Yahoo Finance",
       "url": "https://www.yahoo.com/finance/economy/policy/articles/fed-rate-cut-hopes-2027-201300614.html",
@@ -4755,7 +4757,7 @@
       "is_new": false
     },
     {
-      "id": "src_100",
+      "id": "src_109",
       "title": "Treasury yields are steady as investors await more economic data",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/24/treasury-yields-bonds-inflation.html",
@@ -4775,7 +4777,7 @@
       "is_new": false
     },
     {
-      "id": "src_150",
+      "id": "src_159",
       "title": "US 2-year Treasury yield jumps to 4.88% in week to 13 November on Fed hike bets",
       "publisher": "FactIQ",
       "url": "https://www.factiq.com/updates/us-2-year-treasury-yield-jumps-to-4-88-in-week-to-13-november-on-fed-hike-bets-1595",
@@ -4795,7 +4797,7 @@
       "is_new": false
     },
     {
-      "id": "src_095",
+      "id": "src_104",
       "title": "Treasury Yields Extend Fall After U.S. Data Flurry \u2014 2nd Update",
       "publisher": "Morningstar",
       "url": "https://www.morningstar.com/news/dow-jones/202611254801/treasury-yields-extend-fall-after-us-data-flurry",
@@ -4815,7 +4817,7 @@
       "is_new": false
     },
     {
-      "id": "src_124",
+      "id": "src_133",
       "title": "Treasuries: US two-year yields edge up after Fed minutes, official comments",
       "publisher": "Reuters",
       "url": "https://wealthinsights.metrobank.com.ph/news/treasuries-us-two-year-yields-edge-up-after-fed-minutes-official-comments",
@@ -4835,7 +4837,7 @@
       "is_new": false
     },
     {
-      "id": "src_085",
+      "id": "src_094",
       "title": "U.S. Treasury Yields Rise in Shortened Post-Thanksgiving Trade",
       "publisher": "Morningstar/Dow Jones",
       "url": "https://www.morningstar.com/news/dow-jones/202611271029/us-treasury-yields-rise-in-shortened-post-thanksgiving-trade",
@@ -4855,7 +4857,7 @@
       "is_new": false
     },
     {
-      "id": "src_139",
+      "id": "src_148",
       "title": "Fed\u2019s Waller says central bank may need to \u2018shock people\u2019 with half-point rate hike",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html",
@@ -4875,7 +4877,7 @@
       "is_new": false
     },
     {
-      "id": "src_140",
+      "id": "src_149",
       "title": "Federal Open Market Committee",
       "publisher": "Board of Governors of the Federal Reserve System",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
@@ -4895,7 +4897,7 @@
       "is_new": false
     },
     {
-      "id": "src_083",
+      "id": "src_092",
       "title": "Fed minutes: Higher interest rates needed in December as inflation worries mount",
       "publisher": "Associated Press via WBRZ",
       "url": "https://www.wbrz.com/news/fed-minutes-higher-interest-rates-needed-in-december-as-inflation-worries-mount/",
@@ -4915,7 +4917,7 @@
       "is_new": false
     },
     {
-      "id": "src_096",
+      "id": "src_105",
       "title": "Fed rate hike December 2026: What consumers should know",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/11/25/fed-december-rate-hike-consumer-impact.html",
@@ -4935,7 +4937,7 @@
       "is_new": false
     },
     {
-      "id": "src_086",
+      "id": "src_095",
       "title": "US Treasury yields rise in shortened post-Thanksgiving trade",
       "publisher": "The Wall Street Journal",
       "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-in-shortened-post-thanksgiving-trade-f0822039?mod=RSSMSN",
@@ -4955,7 +4957,7 @@
       "is_new": false
     },
     {
-      "id": "src_087",
+      "id": "src_096",
       "title": "December Fed Hike Odds Near 98%, CME FedWatch Shows",
       "publisher": "MarketSpeaker",
       "url": "https://marketspeaker.com/briefs/december-fed-rate-hike-odds-98-percent-cme-fedwatch/",
@@ -4975,7 +4977,7 @@
       "is_new": false
     },
     {
-      "id": "src_064",
+      "id": "src_072",
       "title": "Fed Rate Hike Odds Near 99% Ahead of the December Meeting: What Traders Are Watching This Week",
       "publisher": "Citadelpedia",
       "url": "https://citadelpedia.com/article/fed-rate-hike-odds-december-2026-meeting",
@@ -4995,7 +4997,7 @@
       "is_new": false
     },
     {
-      "id": "src_081",
+      "id": "src_090",
       "title": "CME FedWatch & FOMC OIS Rate Odds",
       "publisher": "CondorEdge",
       "url": "https://condoredge.com/central-banks/fedwatch",
@@ -5015,7 +5017,7 @@
       "is_new": false
     },
     {
-      "id": "src_297",
+      "id": "src_304",
       "title": "The Employment Situation \u2014 September 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.dol.gov/newsroom/economicdata/empsit_10022026.pdf",
@@ -5035,7 +5037,7 @@
       "is_new": false
     },
     {
-      "id": "src_119",
+      "id": "src_128",
       "title": "US weekly jobless claims edge up, but labor market remains resilient",
       "publisher": "Reuters",
       "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-increase-slightly-2026-11-19/",
@@ -5055,7 +5057,7 @@
       "is_new": false
     },
     {
-      "id": "src_074",
+      "id": "src_082",
       "title": "Will the Fed shock people with a 50-basis-point hike at its December 2026 meeting?",
       "publisher": "J.P. Morgan",
       "url": "https://www.jpmorgan.com/insights/markets-and-economy/economy/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting",
@@ -5075,7 +5077,7 @@
       "is_new": false
     },
     {
-      "id": "src_075",
+      "id": "src_083",
       "title": "Fed rate cut odds: what markets are pricing for each FOMC meeting",
       "publisher": "CME Elite Group",
       "url": "https://www.cmelitegroup.com/knowledge-hub/fed-rate-cut-odds/",
@@ -5095,7 +5097,7 @@
       "is_new": false
     },
     {
-      "id": "src_076",
+      "id": "src_084",
       "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations",
       "publisher": "Morningstar",
       "url": "https://www.morningstar.com/news/dow-jones/202612011487/us-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-update",
@@ -5115,7 +5117,7 @@
       "is_new": false
     },
     {
-      "id": "src_070",
+      "id": "src_078",
       "title": "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders",
       "publisher": "WardsAuto",
       "url": "https://www.wardsauto.com/news/odds-fed-hike-benchmark-rate-dec9-100-futures-traders-inflation/876188/",
@@ -5135,7 +5137,7 @@
       "is_new": false
     },
     {
-      "id": "src_079",
+      "id": "src_088",
       "title": "Fed rate probability tracker: reading the market\u2019s odds for each FOMC decision",
       "publisher": "CME Lite Group",
       "url": "https://www.cmelitegroup.co.tt/knowledge-hub/fed-rate-probability/",
@@ -5155,7 +5157,7 @@
       "is_new": false
     },
     {
-      "id": "src_080",
+      "id": "src_089",
       "title": "There's Now a 100% Chance of a Fed Rate Hike in December",
       "publisher": "The Globe and Mail",
       "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/8850401/theres-now-a-100-chance-of-a-fed-rate-hike-in-december/",
@@ -5175,7 +5177,7 @@
       "is_new": false
     },
     {
-      "id": "src_084",
+      "id": "src_093",
       "title": "Hot PCE inflation and revised GDP strengthen December hike expectations",
       "publisher": "TheStreet",
       "url": "https://www.thestreet.com/fed/fed-rate-hike-bets-deliver-fresh-blow-to-your-holiday-budget",
@@ -5195,7 +5197,7 @@
       "is_new": false
     },
     {
-      "id": "src_182",
+      "id": "src_191",
       "title": "Consumer Price Index Latest Numbers \u2014 October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/cpi/latest-numbers.htm",
@@ -5215,7 +5217,7 @@
       "is_new": false
     },
     {
-      "id": "src_090",
+      "id": "src_099",
       "title": "Beige Book - November 2026: Chicago District",
       "publisher": "Federal Reserve Bank of Chicago",
       "url": "https://www.federalreserve.gov/monetarypolicy/beigebook202611-chicago.htm",
@@ -5235,7 +5237,7 @@
       "is_new": false
     },
     {
-      "id": "src_077",
+      "id": "src_085",
       "title": "Traders Now See the Fed Hiking Rates in December and Again in January",
       "publisher": "24/7 Wall St.",
       "url": "https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/",
@@ -5255,7 +5257,7 @@
       "is_new": false
     },
     {
-      "id": "src_071",
+      "id": "src_079",
       "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
@@ -5275,7 +5277,7 @@
       "is_new": false
     },
     {
-      "id": "src_065",
+      "id": "src_073",
       "title": "December 3, 2026",
       "publisher": "PrimeRates",
       "url": "https://primerates.com/2026/12/03/",
@@ -5295,7 +5297,7 @@
       "is_new": false
     },
     {
-      "id": "src_066",
+      "id": "src_074",
       "title": "Interest Rate Probability",
       "publisher": "Triko Alerts",
       "url": "https://trikoalerts.github.io/interest-rate-probability",
@@ -5315,7 +5317,7 @@
       "is_new": false
     },
     {
-      "id": "src_067",
+      "id": "src_075",
       "title": "CME Data Shows 98.9% Probability Fed Will Hike Rates in December",
       "publisher": "WorldAttention",
       "url": "https://worldattention.com/wire/4503599627411500",
@@ -5335,7 +5337,7 @@
       "is_new": false
     },
     {
-      "id": "src_068",
+      "id": "src_076",
       "title": "Par Yield Curve Rates 2026",
       "publisher": "U.S. Department of the Treasury",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv",
@@ -5355,7 +5357,7 @@
       "is_new": false
     },
     {
-      "id": "src_210",
+      "id": "src_218",
       "title": "Employment Situation Summary Table B \u2014 October 2026 Results",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/empsit.b.htm",
@@ -5375,8 +5377,8 @@
       "is_new": false
     },
     {
-      "id": "src_056",
-      "title": "The Employment Situation - November 2026",
+      "id": "src_064",
+      "title": "The Employment Situation \u2014 November 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.dol.gov/newsroom/economicdata/empsit_12042026.pdf",
       "published_at": "2026-12-04T08:30:00-05:00",
@@ -5387,14 +5389,14 @@
       "confidence": "high",
       "claim_type": "official_data",
       "event_key": "2026_11_employment_situation_release",
-      "evidence_text": "Nonfarm payroll employment fell by 6,000 in November, unemployment was 4.0 percent, and average hourly earnings rose 0.2 percent month over month.",
-      "why_it_matters": "Flat-to-negative payroll growth indicates labor-market cooling that could support additional rate cuts, while moderate wage growth limits inflationary pressure.",
+      "evidence_text": "Nonfarm payroll employment was essentially unchanged in November, while the unemployment rate was 4.0 percent.",
+      "why_it_matters": "Stagnant payroll growth indicates labor-market cooling, which can reduce wage and inflation pressure and support a less restrictive policy stance.",
       "official": true,
       "first_seen_at": "2026-12-04T19:51:17+00:00",
       "is_new": false
     },
     {
-      "id": "src_211",
+      "id": "src_219",
       "title": "Employment Situation Summary Table A - October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/empsit.a.htm",
@@ -5414,7 +5416,7 @@
       "is_new": false
     },
     {
-      "id": "src_158",
+      "id": "src_166",
       "title": "Table 7. Consumer Price Index for All Urban Consumers: U.S. city average, by expenditure category, October 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/cpi.t07.htm",
@@ -5434,7 +5436,7 @@
       "is_new": false
     },
     {
-      "id": "src_125",
+      "id": "src_134",
       "title": "2-Year T-Note futures hit 7-session high as yields slip",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/11/19/2-year-t-note-futures-hit-7-session-high-as-yields-slip-11-19-2.html",
@@ -5449,11 +5451,12 @@
       "evidence_text": "The 2-year Treasury yield fell 3 basis points to 4.77% even as markets continued to assign a high probability to a 25-basis-point December hike.",
       "why_it_matters": "Lower short-term yields pointed toward some easing in financial conditions, but elevated hike pricing offset the signal from the yield move.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-12-04T19:51:17+00:00",
       "is_new": false
     },
     {
-      "id": "src_082",
+      "id": "src_091",
       "title": "2-Year T-Note Futures Settlements",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/markets/interest-rates/us-treasury/2-year-us-treasury-note/settlements",
@@ -5473,7 +5476,7 @@
       "is_new": false
     },
     {
-      "id": "src_088",
+      "id": "src_097",
       "title": "2-Year Yield Futures Settlements",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/markets/interest-rates/micro-2-year-yield/settlements",
@@ -5493,7 +5496,7 @@
       "is_new": false
     },
     {
-      "id": "src_058",
+      "id": "src_066",
       "title": "A 94.6% hike probability sets the stage for the Fed and CPI",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.hideRightRail.hideHeader.hideSubnav.hideFooter.hideAddThisExt.html",
@@ -5513,7 +5516,7 @@
       "is_new": false
     },
     {
-      "id": "src_078",
+      "id": "src_086",
       "title": "Gold futures fall for 2nd day as strong JOLTS data lifts rate outlook",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/12/01/gold-futures-fall-for-2nd-day-as-strong-jolts-data-lifts-rate-ou.html",
@@ -5528,11 +5531,12 @@
       "evidence_text": "CME FedWatch showed an 88.9% probability of a 25-basis-point December hike and an 11.1% probability of a 50-basis-point hike.",
       "why_it_matters": "Futures pricing strongly favored additional tightening, signaling that traders expected inflation or activity conditions to warrant a higher policy rate.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-12-08T00:43:06+00:00",
       "is_new": false
     },
     {
-      "id": "src_059",
+      "id": "src_067",
       "title": "Gold futures rally for 3rd session as November payrolls fall",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/12/04/gold-futures-rally-for-3rd-session-as-november-payrolls-fall-12.hideRightRail.hideHeader.hideSubnav.hideFooter.hideAddThisExt.html",
@@ -5552,7 +5556,7 @@
       "is_new": false
     },
     {
-      "id": "src_060",
+      "id": "src_068",
       "title": "10-Year T-Note futures react as yields fall 7 bps on jobs data",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/12/04/10-year-t-note-futures-react-as-yields-fall-7-bps-on-jobs-data-.html",
@@ -5572,7 +5576,7 @@
       "is_new": false
     },
     {
-      "id": "src_046",
+      "id": "src_054",
       "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
@@ -5592,7 +5596,7 @@
       "is_new": false
     },
     {
-      "id": "src_047",
+      "id": "src_055",
       "title": "What to Expect from the Fed's Last Meeting of 2026",
       "publisher": "Morningstar",
       "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026",
@@ -5612,7 +5616,7 @@
       "is_new": false
     },
     {
-      "id": "src_048",
+      "id": "src_056",
       "title": "Will the Fed raise interest rates this week?",
       "publisher": "Investopedia",
       "url": "https://www.investopedia.com/federal-reserve-fed-interest-rates-fomc-december-2026-meeting-preview-12352967",
@@ -5632,7 +5636,7 @@
       "is_new": false
     },
     {
-      "id": "src_061",
+      "id": "src_069",
       "title": "Next week\u2019s Fed meeting, inflation data could be the year\u2019s last major catalysts. Here\u2019s what\u2019s ahead",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html",
@@ -5652,7 +5656,7 @@
       "is_new": false
     },
     {
-      "id": "src_044",
+      "id": "src_052",
       "title": "H.15 Selected Interest Rates \u2014 December 7, 2026",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/releases/h15/current/Default.htm",
@@ -5672,7 +5676,7 @@
       "is_new": false
     },
     {
-      "id": "src_057",
+      "id": "src_065",
       "title": "Employment Situation News Release - November 2026 Results",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
@@ -5692,7 +5696,7 @@
       "is_new": false
     },
     {
-      "id": "src_040",
+      "id": "src_048",
       "title": "Treasury yields edge higher ahead of Fed\u2019s December meeting",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
@@ -5712,7 +5716,7 @@
       "is_new": false
     },
     {
-      "id": "src_041",
+      "id": "src_049",
       "title": "2Y US Treasury yield today? Odds & Predictions 2026",
       "publisher": "Kalshi",
       "url": "https://kalshi.com/markets/kxust2ad/ust-2-year-daily/kxust2ad-26dec08",
@@ -5732,7 +5736,7 @@
       "is_new": false
     },
     {
-      "id": "src_049",
+      "id": "src_057",
       "title": "2-Year Treasury Drives Curve Toward Inversion",
       "publisher": "FNArena",
       "url": "https://fnarena.com/2026/12/07/2-year-treasury-drives-curve-toward-inversion/",
@@ -5752,7 +5756,7 @@
       "is_new": false
     },
     {
-      "id": "src_052",
+      "id": "src_060",
       "title": "Fed Seen Raising Rates Again, With Three Hikes Possible by March",
       "publisher": "Seoul Economic Daily",
       "url": "https://en.sedaily.com/world/2026/12/07/fed-seen-raising-rates-again-with-three-hikes-possible-by",
@@ -5772,7 +5776,7 @@
       "is_new": false
     },
     {
-      "id": "src_050",
+      "id": "src_058",
       "title": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
@@ -5792,7 +5796,7 @@
       "is_new": false
     },
     {
-      "id": "src_051",
+      "id": "src_059",
       "title": "Federal funds effective rate",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=646250c87b1afd04cc6774796fc0cec8&lastobs=4000&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package",
@@ -5812,46 +5816,45 @@
       "is_new": false
     },
     {
-      "id": "src_025",
-      "title": "December 9, 2026: FOMC Projections materials, accessible version",
-      "publisher": "Federal Reserve Board",
+      "id": "src_032",
+      "title": "FOMC Projections materials December 9, 2026",
+      "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
-      "published_at": "2026-12-09T19:00:00Z",
+      "published_at": "2026-12-09T14:00:00-05:00",
       "bucket": "fed_communications",
       "direction": "tightening",
       "score": 1,
       "importance": "high",
       "confidence": "high",
       "claim_type": "official_data",
-      "event_key": "2026_12_09_fomc_projections",
-      "evidence_text": "December projection distributions showed substantial participant expectations for core PCE inflation around or above 4% in 2026 and continued uncertainty around the inflation outlook.",
-      "why_it_matters": "Higher projected core inflation raises the policy rate needed to return inflation to target and reduces the case for rapid cuts.",
+      "event_key": "2026_12_fomc_economic_projections",
+      "evidence_text": "The December projections included federal funds rate forecasts extending above the current policy rate and showing a distribution with substantial upside ranges.",
+      "why_it_matters": "The projected rate path supports a restrictive stance and reduces the case for imminent cuts.",
       "official": true,
       "first_seen_at": "2026-12-10T01:41:02+00:00",
       "is_new": false
     },
     {
-      "id": "src_039",
+      "id": "src_033",
       "title": "December 8-9, 2026 FOMC Meeting",
-      "publisher": "Federal Reserve",
+      "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm",
-      "published_at": "2026-12-09T00:00:00-05:00",
+      "published_at": "2026-12-09T14:00:00-05:00",
       "bucket": "fed_communications",
       "direction": "tightening",
       "score": 1,
-      "importance": "high",
-      "confidence": "medium",
+      "importance": "medium",
+      "confidence": "high",
       "claim_type": "documented_fact",
-      "event_key": "2026_12_fomc_press_conference",
-      "evidence_text": "The Federal Reserve published the December 9 FOMC press-conference materials alongside the meeting statement and projections.",
-      "why_it_matters": "The accompanying communication and projections provide the central bank's forward-looking assessment of inflation, employment, and future policy.",
+      "event_key": "2026_12_fomc_meeting",
+      "evidence_text": "The Federal Reserve published the December meeting statement, implementation note, and press-conference materials following the two-day FOMC meeting.",
+      "why_it_matters": "The meeting package documents a policy episode centered on maintaining or increasing restriction rather than extending an easing cycle.",
       "official": true,
-      "collected_at": "2026-12-16T05:10:18+00:00",
       "first_seen_at": "2026-12-10T01:41:02+00:00",
       "is_new": false
     },
     {
-      "id": "src_028",
+      "id": "src_034",
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
@@ -5871,27 +5874,26 @@
       "is_new": false
     },
     {
-      "id": "src_026",
-      "title": "Implementation Note issued December 9, 2026",
-      "publisher": "Federal Reserve Board",
+      "id": "src_035",
+      "title": "Federal Reserve issues Implementation Note",
+      "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
-      "published_at": "2026-12-09T19:00:00Z",
+      "published_at": "2026-12-09T14:00:00-05:00",
       "bucket": "fed_communications",
       "direction": "tightening",
       "score": 2,
-      "importance": "high",
+      "importance": "medium",
       "confidence": "high",
       "claim_type": "documented_fact",
       "event_key": "2026_12_fomc_rate_hike",
-      "evidence_text": "The Federal Reserve raised the interest rate paid on reserve balances to 4.15% and directed operations to maintain a 4.00%\u20134.25% federal funds target range.",
-      "why_it_matters": "The implementation details confirm the operational transmission of the FOMC\u2019s restrictive policy decision.",
+      "evidence_text": "The Federal Reserve raised the interest rate paid on reserve balances to 4.15% and the primary credit rate to 4.25%.",
+      "why_it_matters": "The implementation actions confirm that the policy-rate increase was operationally enacted rather than merely signaled.",
       "official": true,
-      "collected_at": "2026-12-10T01:41:02+00:00",
       "first_seen_at": "2026-12-10T01:41:02+00:00",
       "is_new": false
     },
     {
-      "id": "src_042",
+      "id": "src_050",
       "title": "Fed Watch: Fed Rate Hike & Cut Probabilities by FOMC Meeting",
       "publisher": "MacroFinance",
       "url": "https://macrofinance.ai/fed-watch/",
@@ -5911,7 +5913,7 @@
       "is_new": false
     },
     {
-      "id": "src_032",
+      "id": "src_039",
       "title": "Fed unanimously raises rates; Treasury yields pull back",
       "publisher": "Reuters",
       "url": "https://www.kansascity.com/news/business/article318475808.html",
@@ -5931,27 +5933,26 @@
       "is_new": false
     },
     {
-      "id": "src_097",
+      "id": "src_106",
       "title": "TREASURIES-US yields little changed as AI rally fades",
-      "publisher": "Fidelity News",
+      "publisher": "Reuters",
       "url": "https://www.fidelity.com/news/article/default/202611241458RTRSNEWSCOMBINED_L6N47513G_1",
       "published_at": "2026-11-24T14:58:00Z",
       "bucket": "market_pricing",
       "direction": "tightening",
-      "score": 1,
-      "importance": "medium",
-      "confidence": "medium",
-      "claim_type": "interpretation",
-      "event_key": "2026_11_24_treasury_2y_yield_and_fed_expectations",
-      "evidence_text": "The two-year U.S. Treasury yield rose about two basis points to approximately 4.685% while markets assessed forthcoming data relevant to Federal Reserve policy.",
-      "why_it_matters": "The move reflects firmer short-rate pricing and therefore suggests reduced expectations for additional policy easing.",
+      "score": 2,
+      "importance": "high",
+      "confidence": "high",
+      "claim_type": "official_data",
+      "event_key": "2026_11_24_fed_hike_pricing",
+      "evidence_text": "CME FedWatch showed markets fully pricing a 25-basis-point December Fed hike, while the two-year Treasury yield rose to 4.685%.",
+      "why_it_matters": "Higher front-end yields and fully priced near-term tightening indicate that market expectations had shifted decisively away from an easing regime.",
       "official": false,
-      "collected_at": "2026-12-10T01:41:02+00:00",
       "first_seen_at": "2026-12-10T01:41:02+00:00",
       "is_new": false
     },
     {
-      "id": "src_018",
+      "id": "src_022",
       "title": "Consumer Price Index News Release - November 2026 Results",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
@@ -5971,26 +5972,26 @@
       "is_new": false
     },
     {
-      "id": "src_021",
+      "id": "src_040",
       "title": "Transcript of Chairman Warsh\u2019s Press Conference December 9, 2026",
-      "publisher": "Federal Reserve",
+      "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
-      "published_at": "2026-12-10T00:00:00Z",
+      "published_at": "2026-12-09T00:00:00Z",
       "bucket": "fed_communications",
       "direction": "tightening",
-      "score": 1,
+      "score": 2,
       "importance": "high",
       "confidence": "high",
       "claim_type": "documented_fact",
       "event_key": "2026_12_fomc_press_conference",
-      "evidence_text": "Chairman Warsh described the labor market as close to full employment and characterized the economy as vigorous and resilient, with unemployment near 4%.",
-      "why_it_matters": "A resilient labor market reduces the need for accommodation and gives the Fed room to prioritize bringing inflation down.",
+      "evidence_text": "Warsh characterized the labor market as close to full employment and described the economy as vigorous and resilient near full employment after the rate increase.",
+      "why_it_matters": "A full-employment assessment reduces the Fed\u2019s incentive to cut rates and reinforces attention to inflation risks.",
       "official": true,
       "first_seen_at": "2026-12-11T04:38:20+00:00",
       "is_new": false
     },
     {
-      "id": "src_033",
+      "id": "src_041",
       "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump\u2019s protests",
       "publisher": "CNBC",
       "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
@@ -6010,7 +6011,7 @@
       "is_new": false
     },
     {
-      "id": "src_034",
+      "id": "src_042",
       "title": "Looking to the Futures",
       "publisher": "Charles Schwab",
       "url": "https://www.schwab.com/learn/story/looking-to-futures",
@@ -6030,7 +6031,7 @@
       "is_new": false
     },
     {
-      "id": "src_043",
+      "id": "src_051",
       "title": "What to Expect from the US Fed\u2019s Last Meeting of 2026",
       "publisher": "Morningstar",
       "url": "https://global.morningstar.com/en-gb/economy/what-expect-us-feds-last-meeting-2026",
@@ -6050,7 +6051,7 @@
       "is_new": false
     },
     {
-      "id": "src_166",
+      "id": "src_175",
       "title": "US weekly jobless claims increase, but labor market remains stable",
       "publisher": "Reuters",
       "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-increase-labor-market-firming-2026-11-12/",
@@ -6070,27 +6071,26 @@
       "is_new": false
     },
     {
-      "id": "src_035",
-      "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+      "id": "src_047",
+      "title": "Fed raises rates, sees more hikes coming",
       "publisher": "Reuters",
-      "url": "https://www.reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
-      "published_at": "2026-12-09T00:00:00Z",
+      "url": "http://reuters.com/business/fed-poised-unveil-rate-hike-updated-policymaker-projections-2026-12-09/",
+      "published_at": "2026-12-09T00:00:00-05:00",
       "bucket": "market_pricing",
       "direction": "tightening",
       "score": 2,
       "importance": "high",
       "confidence": "medium",
-      "claim_type": "interpretation",
-      "event_key": "2026_12_09_fomc_rate_hike",
-      "evidence_text": "The Federal Reserve raised its target range by 25 basis points, while futures pricing put the probability of another quarter-point hike in January near 70%.",
-      "why_it_matters": "An enacted hike combined with high odds of another increase directly indicates a tightening reaction function.",
+      "claim_type": "documented_fact",
+      "event_key": "2026_12_fomc_rate_hike",
+      "evidence_text": "Reuters reported that futures implied roughly 70% odds of another quarter-point hike in January and approximately even odds of an additional March hike.",
+      "why_it_matters": "Market pricing for near-term hikes indicates that investors expected policy to move further away from an easing regime.",
       "official": false,
-      "collected_at": "2026-12-15T08:52:51+00:00",
       "first_seen_at": "2026-12-12T04:26:49+00:00",
       "is_new": false
     },
     {
-      "id": "src_022",
+      "id": "src_025",
       "title": "The Fed report: December 2026",
       "publisher": "AGNC Investment Corp.",
       "url": "https://agnc.com/the-fed-report-december-2026/",
@@ -6110,7 +6110,7 @@
       "is_new": false
     },
     {
-      "id": "src_023",
+      "id": "src_026",
       "title": "Treasury Yield Curve Flattens as Markets Brace for Fed Hikes",
       "publisher": "The Wall Street Journal",
       "url": "https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa",
@@ -6130,7 +6130,7 @@
       "is_new": false
     },
     {
-      "id": "src_024",
+      "id": "src_027",
       "title": "U.S. Treasury Yields Turn Higher as Investors Absorb Fed's Hawkish Shift",
       "publisher": "Morningstar",
       "url": "https://www.morningstar.com/news/dow-jones/202612101346/us-treasury-yields-turn-higher-as-investors-absorb-feds-hawkish-shift",
@@ -6150,7 +6150,7 @@
       "is_new": false
     },
     {
-      "id": "src_027",
+      "id": "src_029",
       "title": "Summary of Economic Projections",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf",
@@ -6170,7 +6170,7 @@
       "is_new": false
     },
     {
-      "id": "src_036",
+      "id": "src_043",
       "title": "Fed policymakers see two more rate hikes in 2027, forecasts show",
       "publisher": "Reuters",
       "url": "http://www.reuters.com/business/fed-policymakers-see-two-more-rate-hikes-2027-forecasts-show-2026-12-09/",
@@ -6190,7 +6190,7 @@
       "is_new": false
     },
     {
-      "id": "src_063",
+      "id": "src_071",
       "title": "Unemployment Insurance Weekly Claims \u2014 Week Ending November 28, 2026",
       "publisher": "U.S. Department of Labor",
       "url": "https://www.dol.gov/newsroom/releases/ETA",
@@ -6210,27 +6210,27 @@
       "is_new": false
     },
     {
-      "id": "src_019",
-      "title": "Real Earnings - November 2026",
+      "id": "src_023",
+      "title": "Real Earnings \u2014 November 2026",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.dol.gov/newsroom/economicdata/realer_12102026.pdf",
       "published_at": "2026-12-10T08:30:00-05:00",
       "bucket": "inflation",
-      "direction": "easing",
-      "score": -1,
+      "direction": "tightening",
+      "score": 1,
       "importance": "medium",
       "confidence": "high",
       "claim_type": "official_data",
       "event_key": "2026_11_real_earnings_release",
-      "evidence_text": "Real average hourly earnings increased 0.3 percent in November but decreased 0.7 percent from a year earlier.",
-      "why_it_matters": "The annual decline in real hourly earnings points to subdued underlying wage purchasing power and weakens the case for further tightening, although it is not a direct measure of inflation.",
+      "evidence_text": "Real average hourly earnings increased 0.3 percent from October to November, and real average weekly earnings also rose 0.3 percent.",
+      "why_it_matters": "Improving real incomes can support consumer demand, potentially slowing disinflation and reducing the urgency for additional monetary easing.",
       "official": true,
       "first_seen_at": "2026-12-15T08:52:51+00:00",
       "is_new": false
     },
     {
-      "id": "src_091",
-      "title": "The Beige Book - November 2026",
+      "id": "src_100",
+      "title": "Beige Book \u2014 November 2026",
       "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/monetarypolicy/files/BeigeBook_20261125.pdf",
       "published_at": "2026-11-25T19:00:00Z",
@@ -6241,15 +6241,14 @@
       "confidence": "high",
       "claim_type": "official_data",
       "event_key": "2026_11_beige_book",
-      "evidence_text": "District contacts reported modest employment gains, persistent shortages for skilled and technical workers, and expectations for a similar hiring pace over the following year.",
-      "why_it_matters": "Ongoing skilled-worker shortages could sustain wage pressure, but modest expected hiring keeps the labor signal mixed rather than clearly tightening.",
+      "evidence_text": "District contacts described employment as stable or slightly higher, with wages and benefits generally rising modestly and some pressure in hard-to-fill positions.",
+      "why_it_matters": "Moderate wage growth and a broadly stable labor market do not create a strong case for either additional easing or urgent tightening.",
       "official": true,
-      "collected_at": "2026-12-15T08:52:51+00:00",
       "first_seen_at": "2026-12-15T08:52:51+00:00",
       "is_new": false
     },
     {
-      "id": "src_029",
+      "id": "src_036",
       "title": "FOMC statement, December 8\u20139, 2026",
       "publisher": "Federal Reserve Board",
       "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
@@ -6269,7 +6268,7 @@
       "is_new": false
     },
     {
-      "id": "src_037",
+      "id": "src_044",
       "title": "Fed Raises Rates Again and Plans for More",
       "publisher": "The New York Times",
       "url": "https://www.nytimes.com/2026/12/09/business/economy/how-to-read-the-feds-projections-like-a-pro.html",
@@ -6289,7 +6288,7 @@
       "is_new": false
     },
     {
-      "id": "src_038",
+      "id": "src_045",
       "title": "FOMC Statement: December 2026",
       "publisher": "J.P. Morgan Asset Management",
       "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/portfolio-insights/fixed-income/fixed-income-perspectives/fomc-statement-december-2026/",
@@ -6309,7 +6308,7 @@
       "is_new": false
     },
     {
-      "id": "src_010",
+      "id": "src_015",
       "title": "December Fed Meeting Updates and Commentary",
       "publisher": "MSN",
       "url": "https://www.msn.com/en-us/news/other/december-fed-meeting-updates-and-commentary/ar-AA2j4eJH",
@@ -6329,27 +6328,26 @@
       "is_new": false
     },
     {
-      "id": "src_004",
-      "title": "Speech by Vice Chair for Supervision Michelle W. Bowman",
+      "id": "src_030",
+      "title": "December 2026 FOMC projections materials",
       "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-      "published_at": "2026-12-15T14:00:00Z",
+      "published_at": "2026-12-09T19:00:00Z",
       "bucket": "fed_communications",
-      "direction": "neutral",
-      "score": 0,
+      "direction": "tightening",
+      "score": 1,
       "importance": "medium",
-      "confidence": "low",
-      "claim_type": "documented_fact",
-      "event_key": "2026_12_bowman_monetary_policy_supervision_speech",
-      "evidence_text": "Bowman was scheduled to discuss monetary policy alongside supervision and regulation at the Yale CEO Summit.",
-      "why_it_matters": "The speech topic is relevant to policy assessment, but the available record does not establish a directional view on future rates.",
+      "confidence": "medium",
+      "claim_type": "official_data",
+      "event_key": "2026_12_09_fomc_projections",
+      "evidence_text": "The December meeting included updated participant projections for inflation, unemployment, output, and the federal funds rate through 2029.",
+      "why_it_matters": "Updated projections are a key signal of how policymakers balance persistent inflation against labor-market conditions, with the contemporaneous rate hike indicating a restrictive bias.",
       "official": true,
-      "collected_at": "2026-12-16T05:10:18+00:00",
       "first_seen_at": "2026-12-16T05:10:18+00:00",
       "is_new": false
     },
     {
-      "id": "src_006",
+      "id": "src_010",
       "title": "Speech by Vice Chair Philip N. Jefferson",
       "publisher": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/2026-speeches.htm",
@@ -6369,7 +6367,7 @@
       "is_new": false
     },
     {
-      "id": "src_009",
+      "id": "src_014",
       "title": "October 2026 12-Month Percent Changes",
       "publisher": "U.S. Bureau of Labor Statistics",
       "url": "https://www.bls.gov/cpi/notices/2026/12m-changes-202610.htm",
@@ -6384,11 +6382,12 @@
       "evidence_text": "BLS stated that missing October 2025 survey data prevented publication of twelve-month changes for several October 2026 CPI series.",
       "why_it_matters": "Data limitations reduce the reliability of year-over-year inflation comparisons that would otherwise inform the Fed's policy calibration.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-12-16T11:36:18+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "src_069",
+      "id": "src_077",
       "title": "Copper futures rally for 3rd straight session as ore tightens",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/12/03/copper-futures-rally-for-3rd-straight-session-as-ore-tightens-1.html",
@@ -6403,11 +6402,12 @@
       "evidence_text": "CME FedWatch indicated a 93.2% probability of a 25-basis-point December hike and a 68.3% probability of another hike in January.",
       "why_it_matters": "Pricing of a likely consecutive hike suggests markets expected the Fed to continue tightening beyond the immediate meeting.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-12-16T11:36:18+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "src_007",
+      "id": "src_011",
       "title": "2-Year T-Note futures rose for 5th session as yields fell",
       "publisher": "CME Group",
       "url": "https://www.cmegroup.com/videos/2026/12/15/2-year-t-note-futures-rose-for-5th-session-as-yields-fell-12-15.html",
@@ -6422,7 +6422,122 @@
       "evidence_text": "The 2-year Treasury yield declined about 6 basis points to 4.68% as demand for 2-year note futures increased.",
       "why_it_matters": "A lower policy-sensitive yield can ease financial conditions and signal reduced near-term tightening pressure, although it does not by itself establish a return to cuts.",
       "official": true,
+      "collected_at": "2026-12-16T11:36:18+00:00",
       "first_seen_at": "2026-12-16T11:36:18+00:00",
+      "is_new": false
+    },
+    {
+      "id": "src_024",
+      "title": "Unemployment Insurance Weekly Claims \u2014 week ending December 5, 2026",
+      "publisher": "U.S. Department of Labor",
+      "url": "https://www.dol.gov/sites/dolgov/files/OPA/newsreleases/ui-claims/20261767.pdf",
+      "published_at": "2026-12-10T08:30:00-05:00",
+      "bucket": "employment",
+      "direction": "neutral",
+      "score": 0,
+      "importance": "medium",
+      "confidence": "high",
+      "claim_type": "official_data",
+      "event_key": "2026_12_10_weekly_jobless_claims",
+      "evidence_text": "Initial claims rose to 193,000 for the week ending December 5, while the four-week moving average fell to 191,750 and remained below the year-earlier level.",
+      "why_it_matters": "The low and declining trend in smoothed claims does not show a material deterioration in labor demand that would strongly increase the case for additional Fed cuts.",
+      "official": true,
+      "first_seen_at": "2026-12-17T11:35:45+00:00",
+      "is_new": false
+    },
+    {
+      "id": "src_006",
+      "title": "U.S. Bureau of Labor Statistics homepage",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/home.htm",
+      "published_at": "2026-12-16T00:00:00-05:00",
+      "bucket": "employment",
+      "direction": "easing",
+      "score": -1,
+      "importance": "high",
+      "confidence": "high",
+      "claim_type": "official_data",
+      "event_key": "2026_11_employment_report",
+      "evidence_text": "The November unemployment rate was 4.0% and payroll employment fell by 6,000 on a preliminary basis.",
+      "why_it_matters": "Weak payroll growth points to softer labor-market momentum, increasing the case for eventual policy easing if weakness persists.",
+      "official": true,
+      "first_seen_at": "2026-12-17T11:35:45+00:00",
+      "is_new": true
+    },
+    {
+      "id": "src_087",
+      "title": "Fed Decision 9 December 2026: Second Hike Under Warsh, Dot Plot Median Shows Two More Hikes in 2027",
+      "publisher": "Admiral Markets",
+      "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/warsh-press-conference-preview-december-9-2026",
+      "published_at": "2026-12-01T00:00:00Z",
+      "bucket": "market_pricing",
+      "direction": "tightening",
+      "score": 2,
+      "importance": "medium",
+      "confidence": "medium",
+      "claim_type": "interpretation",
+      "event_key": "2026_12_09_fomc_rate_hike",
+      "evidence_text": "The report states that the Fed raised its target range by 25 basis points to 4.00%\u20134.25% and that markets had priced about a 95% probability of the hike beforehand.",
+      "why_it_matters": "An enacted rate increase and strong pre-meeting pricing demonstrate a clear tightening impulse in the reaction function.",
+      "official": false,
+      "first_seen_at": "2026-12-17T11:35:45+00:00",
+      "is_new": true
+    },
+    {
+      "id": "src_012",
+      "title": "Treasury Curve Hovers Near Two-Year Flattest as Markets Price More Fed Hikes",
+      "publisher": "Fixed Income News Australia",
+      "url": "https://www.fixedincomenews.com.au/treasury-curve-hovers-near-two-year-flattest-as-markets-price-more-fed-hikes/",
+      "published_at": "2026-12-15T00:00:00Z",
+      "bucket": "market_pricing",
+      "direction": "tightening",
+      "score": 1,
+      "importance": "medium",
+      "confidence": "medium",
+      "claim_type": "interpretation",
+      "event_key": "2026_12_15_treasury_curve_hikes",
+      "evidence_text": "Short-dated Treasury yields remained elevated as investors considered additional Fed hikes, with the two-year yield reported at 4.753%.",
+      "why_it_matters": "Persistent elevation in the policy-sensitive two-year sector suggests investors expect restrictive policy to last or become more restrictive.",
+      "official": true,
+      "first_seen_at": "2026-12-17T11:35:45+00:00",
+      "is_new": true
+    },
+    {
+      "id": "src_013",
+      "title": "TREASURIES-US yield curve flattest in two years on Fed tightening bets",
+      "publisher": "Reuters",
+      "url": "https://wealthinsights.metrobank.com.ph/news/treasuries-us-yield-curve-flattest-in-two-years-on-fed-tightening-bets",
+      "published_at": "2026-12-15T00:00:00Z",
+      "bucket": "market_pricing",
+      "direction": "tightening",
+      "score": 1,
+      "importance": "medium",
+      "confidence": "high",
+      "claim_type": "interpretation",
+      "event_key": "2026_12_15_treasury_curve_hikes",
+      "evidence_text": "The two-year Treasury yield fell modestly to 4.734%, but the curve remained near its flattest in two years as traders priced further rate increases.",
+      "why_it_matters": "A flat curve driven by elevated short-term yields is consistent with expectations for fewer cuts or additional tightening.",
+      "official": false,
+      "first_seen_at": "2026-12-17T11:35:45+00:00",
+      "is_new": true
+    },
+    {
+      "id": "src_028",
+      "title": "What Do Markets Expect From the Fed in 2027?",
+      "publisher": "The Wall Street Journal",
+      "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/what-do-markets-expect-from-the-fed-in-2027--o2QadWfbdh01lWZz6dMO",
+      "published_at": "2026-12-09T20:10:00Z",
+      "bucket": "market_pricing",
+      "direction": "tightening",
+      "score": 2,
+      "importance": "high",
+      "confidence": "medium",
+      "claim_type": "interpretation",
+      "event_key": "2026_12_09_forward_hike_pricing",
+      "evidence_text": "Futures markets indicated a 95% probability of a quarter-point hike and expectations for one or two additional increases early in 2027.",
+      "why_it_matters": "Forward pricing for multiple hikes signals that markets viewed the Fed as moving into, or remaining in, a tightening regime.",
+      "official": false,
+      "first_seen_at": "2026-12-17T11:35:45+00:00",
       "is_new": true
     }
   ]
