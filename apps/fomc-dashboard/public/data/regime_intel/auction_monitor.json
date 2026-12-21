@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:36:28+00:00",
+  "generated_at": "2026-12-21T11:36:52+00:00",
   "available": true,
   "source": "TreasuryDirect TA_WS securities API",
   "method": "Each 5/7/10/20/30y coupon auction scored vs the trailing 12 months of the same term (excluding itself): bid-to-cover, indirect share and dealer share of competitive awards; two weak readings = stress, one = watch (no LLM).",
@@ -117,7 +117,7 @@
       "bid_to_cover": 2.36,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.482,
+      "bc_avg_12m": 2.497,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
@@ -219,7 +219,7 @@
       "bid_to_cover": 2.54,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.474,
+      "bc_avg_12m": 2.492,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
@@ -325,7 +325,7 @@
       "bid_to_cover": 2.61,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.474,
+      "bc_avg_12m": 2.492,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
@@ -393,7 +393,7 @@
       "bid_to_cover": 2.82,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.403,
+      "bc_avg_12m": 2.416,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
@@ -427,7 +427,7 @@
       "bid_to_cover": 2.39,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.439,
+      "bc_avg_12m": 2.456,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
@@ -533,7 +533,7 @@
       "bid_to_cover": 2.44,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.474,
+      "bc_avg_12m": 2.505,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
@@ -635,12 +635,14 @@
       "bid_to_cover": 2.33,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.474,
+      "bc_avg_12m": 2.505,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
-      "flags": [],
-      "status": "ok"
+      "flags": [
+        "bid-to-cover 2.33 below 12m avg 2.50 by >=0.15"
+      ],
+      "status": "watch"
     },
     {
       "cusip": "91282CQQ7",
@@ -737,12 +739,12 @@
       "bid_to_cover": 2.3,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.474,
+      "bc_avg_12m": 2.505,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
       "flags": [
-        "bid-to-cover 2.30 below 12m avg 2.47 by >=0.15"
+        "bid-to-cover 2.30 below 12m avg 2.50 by >=0.15"
       ],
       "status": "watch"
     },
@@ -841,7 +843,7 @@
       "bid_to_cover": 2.39,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.455,
+      "bc_avg_12m": 2.51,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
@@ -945,7 +947,7 @@
       "bid_to_cover": 2.45,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.455,
+      "bc_avg_12m": 2.51,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
@@ -1015,7 +1017,7 @@
       "bid_to_cover": 2.75,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.433,
+      "bc_avg_12m": 2.48,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
@@ -1051,7 +1053,7 @@
       "bid_to_cover": 2.66,
       "indirect_pct": null,
       "dealer_pct": null,
-      "bc_avg_12m": 2.357,
+      "bc_avg_12m": 2.39,
       "indirect_avg_12m": null,
       "dealer_avg_12m": null,
       "tail_bp": null,
@@ -1367,23 +1369,6 @@
       "tail_bp": null,
       "flags": [],
       "status": "ok"
-    },
-    {
-      "cusip": "912810UP1",
-      "term": "30-Year",
-      "type": "Bond",
-      "reopening": false,
-      "auction_date": "2025-11-13",
-      "high_yield": 4.694,
-      "bid_to_cover": 2.29,
-      "indirect_pct": null,
-      "dealer_pct": null,
-      "bc_avg_12m": null,
-      "indirect_avg_12m": null,
-      "dealer_avg_12m": null,
-      "tail_bp": null,
-      "flags": [],
-      "status": "ok"
     }
   ],
   "upcoming": [
@@ -1400,6 +1385,20 @@
       "announcement_date": "2026-12-17",
       "offering_amount": "24000000000",
       "reopening": true
+    },
+    {
+      "term": "5-Year",
+      "auction_date": "2026-12-28",
+      "announcement_date": "2026-12-23",
+      "offering_amount": null,
+      "reopening": false
+    },
+    {
+      "term": "7-Year",
+      "auction_date": "2026-12-29",
+      "announcement_date": "2026-12-23",
+      "offering_amount": null,
+      "reopening": false
     }
   ],
   "summary": {
