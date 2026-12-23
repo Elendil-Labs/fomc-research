@@ -1,10 +1,27 @@
 {
-  "generated_at": "2026-12-22T11:36:44+00:00",
+  "generated_at": "2026-12-23T11:36:41+00:00",
   "available": true,
   "source": "TreasuryDirect TA_WS securities API",
   "method": "Each 5/7/10/20/30y coupon auction scored vs the trailing 12 months of the same term (excluding itself): bid-to-cover, indirect share and dealer share of competitive awards; two weak readings = stress, one = watch (no LLM).",
   "note_on_tail": "tail_bp is always null: the when-issued yield at the 1pm close, needed for the true tail/stop-through, is not published in the TreasuryDirect API.",
   "auctions": [
+    {
+      "cusip": "912810UZ9",
+      "term": "20-Year",
+      "type": "Bond",
+      "reopening": true,
+      "auction_date": "2026-12-22",
+      "high_yield": 5.44,
+      "bid_to_cover": 2.8,
+      "indirect_pct": null,
+      "dealer_pct": null,
+      "bc_avg_12m": 2.643,
+      "indirect_avg_12m": null,
+      "dealer_avg_12m": null,
+      "tail_bp": null,
+      "flags": [],
+      "status": "ok"
+    },
     {
       "cusip": "912810UY2",
       "term": "30-Year",
@@ -1373,13 +1390,6 @@
   ],
   "upcoming": [
     {
-      "term": "20-Year",
-      "auction_date": "2026-12-22",
-      "announcement_date": "2026-12-17",
-      "offering_amount": "13000000000",
-      "reopening": true
-    },
-    {
       "term": "5-Year",
       "auction_date": "2026-12-23",
       "announcement_date": "2026-12-17",
@@ -1404,11 +1414,8 @@
   "summary": {
     "last_long_end_stress": null,
     "stress_count_90d": 0,
-    "watch_count_90d": 1,
-    "next_long_end_auction": {
-      "term": "20-Year",
-      "auction_date": "2026-12-22"
-    },
-    "read": "0 stress and 1 watch auctions in the last 90 days; no long-end stress in the window; next long-end auction 20-Year on 2026-12-22."
+    "watch_count_90d": 0,
+    "next_long_end_auction": null,
+    "read": "0 stress and 0 watch auctions in the last 90 days; no long-end stress in the window; no long-end auction on the calendar."
   }
 }
