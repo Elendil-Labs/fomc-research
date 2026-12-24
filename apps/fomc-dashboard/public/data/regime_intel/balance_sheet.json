@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:36:34+00:00",
+  "generated_at": "2026-12-24T11:36:33+00:00",
   "available": true,
   "net_lean": 0.15,
   "label": "neutral",
@@ -33,10 +33,10 @@
       "name": "Reverse-repo cushion",
       "unit": "$B",
       "weight": 0.15,
-      "latest": 0.262,
-      "as_of": "2026-12-22",
+      "latest": 1.415,
+      "as_of": "2026-12-23",
       "signal": 1,
-      "detail": "0 $B",
+      "detail": "1 $B",
       "note": "near-depleted (QT cushion gone)"
     },
     {
@@ -45,10 +45,10 @@
       "unit": "%",
       "weight": 0.2,
       "latest": 5.02,
-      "as_of": "2026-12-21",
-      "change_90d": 0.06,
+      "as_of": "2026-12-22",
+      "change_90d": -0.09,
       "signal": 0,
-      "detail": "\u039490d +0.06 %",
+      "detail": "\u039490d -0.09 %",
       "note": "neutral"
     },
     {
@@ -57,7 +57,7 @@
       "unit": "bp",
       "weight": 0.15,
       "latest": 0.02,
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "signal": 0,
       "detail": "+0.02%",
       "note": "neutral"
