@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:36:35+00:00",
+  "generated_at": "2026-12-25T11:36:29+00:00",
   "available": true,
   "net_lean": 0.3,
   "label": "tightening",
@@ -45,10 +45,10 @@
       "name": "Net liquidity (WALCL \u2212 TGA \u2212 RRP)",
       "unit": "$M",
       "weight": 0.2,
-      "latest": 5898588.0,
+      "latest": 5899153.0,
       "as_of": "2026-12-16",
       "prior_as_of": "2026-09-16",
-      "change_90d": 29698.0,
+      "change_90d": 30209.0,
       "signal": 0,
       "detail": "\u039491d +30 $B",
       "note": "neutral"

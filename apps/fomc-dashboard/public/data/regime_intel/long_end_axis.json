@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:36:39+00:00",
+  "generated_at": "2026-12-25T11:36:32+00:00",
   "available": true,
   "source": "FRED API + NY Fed ACM + ICE BofA MOVE (via Yahoo)",
   "method": "Deterministic level/20-day-change checks against the 2022-10 and 2023-10 long-end bottoms; valuation boxes use the 2023 levels, timing boxes need elevated MOVE and a stalled front end (no LLM).",
@@ -46,11 +46,11 @@
       "group": "valuation",
       "threshold": 0.45,
       "rule": "latest >= 0.45 (2023-10-19 bottom level)",
-      "latest": 0.6609,
-      "as_of": "2026-12-22",
-      "change_20d": -0.0022,
+      "latest": 0.6619,
+      "as_of": "2026-12-23",
+      "change_20d": 0.0121,
       "checked": true,
-      "detail": "0.66 pp (20d -0.00)",
+      "detail": "0.66 pp (20d +0.01)",
       "note": "Term premium is the compensation for duration risk; it was 0.45 at the 2023 bottom and negative at the 2022 one."
     },
     {
@@ -61,7 +61,7 @@
       "threshold": 0.05,
       "rule": "20-day change <= +0.05pp",
       "latest": 2.17,
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "change_20d": 0.05,
       "checked": true,
       "detail": "2.17 % (20d +0.05)",
@@ -74,11 +74,11 @@
       "group": "timing",
       "threshold": 130,
       "rule": "latest >= 130 (2023 bottom ~130, 2022 ~160)",
-      "latest": 85.05,
-      "as_of": "2026-12-23",
-      "change_20d": -13.79,
+      "latest": 82.73,
+      "as_of": "2026-12-24",
+      "change_20d": -14.81,
       "checked": false,
-      "detail": "85.05 index (20d -13.79)",
+      "detail": "82.73 index (20d -14.81)",
       "note": "Both bottoms came with rates vol elevated; a calm MOVE says the flush has not happened yet."
     },
     {
@@ -158,11 +158,11 @@
       "group": "context",
       "threshold": null,
       "rule": "context only",
-      "latest": 7.15,
-      "as_of": "2026-12-17",
-      "change_20d": -0.13,
+      "latest": 7.21,
+      "as_of": "2026-12-24",
+      "change_20d": 0.0,
       "checked": null,
-      "detail": "7.15 % (20d -0.13)",
+      "detail": "7.21 % (20d +0.00)",
       "note": "Where the long end bites the real economy."
     }
   ]
