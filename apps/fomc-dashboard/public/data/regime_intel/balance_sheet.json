@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-28T11:36:33+00:00",
+  "generated_at": "2026-12-29T11:36:44+00:00",
   "available": true,
-  "net_lean": 0.15,
-  "label": "neutral",
+  "net_lean": 0.3,
+  "label": "tightening",
   "indicators": [
     {
       "id": "WALCL",
       "name": "Fed balance sheet",
       "unit": "$M",
       "weight": 0.28,
-      "latest": 6749679.0,
-      "as_of": "2026-12-16",
-      "change_90d": 3131.0,
+      "latest": 6758063.0,
+      "as_of": "2026-12-23",
+      "change_90d": 10359.0,
       "signal": 0,
-      "detail": "\u039490d +3,131.00 $M",
+      "detail": "\u039490d +10,359.00 $M",
       "note": "neutral"
     },
     {
@@ -21,11 +21,11 @@
       "name": "Bank reserves",
       "unit": "$M",
       "weight": 0.22,
-      "latest": 2995713.0,
-      "as_of": "2026-12-16",
-      "change_90d": -18081.0,
+      "latest": 2950373.0,
+      "as_of": "2026-12-23",
+      "change_90d": 20180.0,
       "signal": 0,
-      "detail": "\u039490d -18,081.00 $M",
+      "detail": "\u039490d +20,180.00 $M",
       "note": "neutral"
     },
     {
@@ -34,7 +34,7 @@
       "unit": "$B",
       "weight": 0.15,
       "latest": 0.85,
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-28",
       "signal": 1,
       "detail": "1 $B",
       "note": "near-depleted (QT cushion gone)"
@@ -44,11 +44,11 @@
       "name": "10y Treasury yield (term-premium proxy)",
       "unit": "%",
       "weight": 0.2,
-      "latest": 5.02,
-      "as_of": "2026-12-22",
-      "change_90d": -0.09,
+      "latest": 5.04,
+      "as_of": "2026-12-24",
+      "change_90d": -0.13,
       "signal": 0,
-      "detail": "\u039490d -0.09 %",
+      "detail": "\u039490d -0.13 %",
       "note": "neutral"
     },
     {
@@ -56,11 +56,11 @@
       "name": "Repo stress (SOFR \u2212 IORB)",
       "unit": "bp",
       "weight": 0.15,
-      "latest": 0.04,
-      "as_of": "2026-12-23",
-      "signal": 0,
-      "detail": "+0.04%",
-      "note": "neutral"
+      "latest": 0.07,
+      "as_of": "2026-12-24",
+      "signal": 1,
+      "detail": "+0.07%",
+      "note": "funding stress"
     }
   ],
   "method": "Weighted -1/0/+1 signals from FRED primary series (deterministic; no LLM).",
