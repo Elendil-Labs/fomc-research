@@ -791,6 +791,13 @@
       "inferred_regime": "Tightening",
       "conviction": "High",
       "new_this_run": 2
+    },
+    {
+      "date": "2027-01-01",
+      "net_lean": 0.6602,
+      "inferred_regime": "Tightening",
+      "conviction": "High",
+      "new_this_run": 8
     }
   ]
 }

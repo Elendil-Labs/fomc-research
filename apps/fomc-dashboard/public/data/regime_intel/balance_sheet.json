@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:36:25+00:00",
+  "generated_at": "2027-01-01T11:36:18+00:00",
   "available": true,
   "net_lean": 0.1,
   "label": "neutral",
@@ -9,11 +9,11 @@
       "name": "Fed balance sheet",
       "unit": "$M",
       "weight": 0.28,
-      "latest": 6758063.0,
-      "as_of": "2026-12-23",
-      "change_90d": 10359.0,
+      "latest": 6750637.0,
+      "as_of": "2026-12-30",
+      "change_90d": 7606.0,
       "signal": 0,
-      "detail": "\u039490d +10,359.00 $M",
+      "detail": "\u039490d +7,606.00 $M",
       "note": "neutral"
     },
     {
@@ -21,11 +21,11 @@
       "name": "Bank reserves",
       "unit": "$M",
       "weight": 0.22,
-      "latest": 2950373.0,
-      "as_of": "2026-12-23",
-      "change_90d": 20180.0,
+      "latest": 2962022.0,
+      "as_of": "2026-12-30",
+      "change_90d": 13932.0,
       "signal": 0,
-      "detail": "\u039490d +20,180.00 $M",
+      "detail": "\u039490d +13,932.00 $M",
       "note": "neutral"
     },
     {
@@ -33,10 +33,10 @@
       "name": "Reverse-repo cushion",
       "unit": "$B",
       "weight": 0.15,
-      "latest": 0.6,
-      "as_of": "2026-12-30",
+      "latest": 22.276,
+      "as_of": "2026-12-31",
       "signal": 1,
-      "detail": "1 $B",
+      "detail": "22 $B",
       "note": "near-depleted (QT cushion gone)"
     },
     {
@@ -44,11 +44,11 @@
       "name": "10y Treasury yield (term-premium proxy)",
       "unit": "%",
       "weight": 0.2,
-      "latest": 5.07,
-      "as_of": "2026-12-29",
-      "change_90d": -0.22,
+      "latest": 5.06,
+      "as_of": "2026-12-30",
+      "change_90d": -0.18,
       "signal": -1,
-      "detail": "\u039490d -0.22 %",
+      "detail": "\u039490d -0.18 %",
       "note": "long-end falling"
     },
     {
@@ -56,10 +56,10 @@
       "name": "Repo stress (SOFR \u2212 IORB)",
       "unit": "bp",
       "weight": 0.15,
-      "latest": 0.06,
-      "as_of": "2026-12-29",
+      "latest": 0.05,
+      "as_of": "2026-12-30",
       "signal": 1,
-      "detail": "+0.06%",
+      "detail": "+0.05%",
       "note": "funding stress"
     }
   ],
